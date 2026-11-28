@@ -18,7 +18,7 @@ GRAFANA_URL="${GRAFANA_URL:-http://localhost:3000}"
 GRAFANA_USER="${GRAFANA_USER:-admin}"
 GRAFANA_PASSWORD="${GRAFANA_PASSWORD:-admin}"
 GRAFANA_NAMESPACE="${GRAFANA_NAMESPACE:-default}"
-OUTPUT_DIR="${OUTPUT_DIR:-${SCRIPT_DIR}/exported-dashboards}"
+OUTPUT_DIR="${OUTPUT_DIR:-${SCRIPT_DIR}/../../dashboards/en}"
 CURL_OPTS="${CURL_OPTS:--s --fail --show-error}"
 
 # DASHBOARDS should be defined in .env as:

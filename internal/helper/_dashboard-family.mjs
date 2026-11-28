@@ -38,7 +38,7 @@ export function resolveDashboardFamily(rawFamily = "") {
     name: familyName,
     tagPrefix: "vm",
     dashboardsRoot,
-    sourceRoot: path.join(dashboardsRoot, "src"),
+    sourceRoot: dashboardsRoot,
     translationRoot: path.join(dashboardsRoot, "translations"),
     localizationRoot: path.join(dashboardsRoot, "localization"),
     languagesConfigPath: path.join(dashboardsRoot, "localization", "languages.json"),

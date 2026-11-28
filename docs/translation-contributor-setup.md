@@ -55,7 +55,7 @@ git pull --ff-only
 
 ## Directory Roles
 
-- `dashboards/src/en`: maintainer-owned English source dashboards
+- `dashboards/en`: maintainer-owned English source dashboards
 - `dashboards/localization/en_to_<language>.json`: human or AI maintained translation mappings
 - `dashboards/localization/missing-en_to_<language>.exact.json`: audit reports with open mapping candidates
 - `dashboards/translations/<language>`: generated dashboard output
@@ -125,15 +125,15 @@ Use this flow when the English source dashboard itself contains wrong or mixed-l
 Edit only files under:
 
 ```text
-dashboards/src/en
+dashboards/en
 ```
 
-For source-only corrections, do not regenerate `dashboards/translations/` unless you intentionally want to refresh generated outputs in the same change. A source-only pull request may contain only `dashboards/src/en/...` and possibly documentation.
+For source-only corrections, do not regenerate `dashboards/translations/` unless you intentionally want to refresh generated outputs in the same change. A source-only pull request may contain only `dashboards/en/...` and possibly documentation.
 
 After editing a source JSON file, validate it:
 
 ```bash
-node -e "JSON.parse(require('fs').readFileSync('dashboards/src/en/EVCC_ Month.json', 'utf8')); console.log('JSON OK')"
+node -e "JSON.parse(require('fs').readFileSync('dashboards/en/month.json', 'utf8')); console.log('JSON OK')"
 git diff --check
 ```
 

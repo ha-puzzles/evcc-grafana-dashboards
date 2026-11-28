@@ -46,8 +46,9 @@ GRAFANA_PASSWORD="your-password"
 # Grafana namespace (for V2 API)
 GRAFANA_NAMESPACE="default"
 
-# Output directory for exported dashboards
-OUTPUT_DIR="./exported-dashboards"
+# Output defaults to the repository dashboards/en/ directory.
+# Optional override (relative paths use the current working directory):
+# OUTPUT_DIR="/path/to/dashboards/en"
 ```
 
 ### Using environment variables
@@ -82,7 +83,7 @@ Options:
     -U, --user USER        Grafana username (default: admin)
     -p, --password PASS    Grafana password
     -n, --namespace NS     Grafana namespace (default: default)
-    -o, --output DIR       Output directory (default: ./exported-dashboards)
+    -o, --output DIR       Output directory (default: repository dashboards/en/ directory)
     -e, --env FILE         Path to .env file (default: ./.env)
     -h, --help             Show help message
 ```
@@ -96,7 +97,7 @@ Export dashboards using defaults from `.env`:
 
 Export to a specific directory:
 ```bash
-./export-dashboards.sh --output /path/to/dashboards
+./export-dashboards.sh --output /path/to/dashboards/en
 ```
 
 Use a different configuration file:
@@ -125,6 +126,8 @@ declare -A DASHBOARDS=(
     ["another-uid"]="another-filename.json"
 )
 ```
+
+By default, exports are written to `dashboards/en/` at the repository root, regardless of the current working directory. `OUTPUT_DIR` or `--output` can override this destination.
 
 ## Output Format
 

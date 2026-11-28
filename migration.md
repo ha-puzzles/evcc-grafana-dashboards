@@ -102,7 +102,7 @@ See also the [EVCC documentation](https://docs.evcc.io/en/reference/configuratio
 
 1. In Grafana, open **Dashboards** → **New** → **Import**.
 2. Upload a dashboard JSON file from one of these folders:
-   - English dashboards: [`dashboards/src/en`](./dashboards/src/en/)
+   - English dashboards: [`dashboards/en`](./dashboards/en/)
    - Localized dashboards: [`dashboards/translations/<language>`](./dashboards/translations/)
 3. Select the VictoriaMetrics data source when prompted, then click **Import**.
 4. Fill out or adapt the parameters of the dashboard.

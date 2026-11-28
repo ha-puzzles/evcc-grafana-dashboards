@@ -29,7 +29,9 @@ class DashboardExportTests(unittest.TestCase):
         return json.loads(result.stdout)
 
     def test_repository_dashboards(self):
-        for path in (ROOT / "dashboards/src/en").glob("*.json"):
+        paths = list((ROOT / "dashboards/en").glob("*.json"))
+        self.assertTrue(paths, "No repository dashboards found")
+        for path in paths:
             with self.subTest(path=path.name):
                 source = json.loads(path.read_text())
                 exported = self.transform(source)
@@ -43,9 +45,12 @@ class DashboardExportTests(unittest.TestCase):
                           for o in objects(exported["spec"])
                           if "grafana.app/export-label" in o.get("labels", {})]
                 self.assertTrue(labels)
-                self.assertEqual(len(labels), len(references))
+                existing_labels = [o["labels"]["grafana.app/export-label"]
+                                   for o in objects(source["spec"])
+                                   if "grafana.app/export-label" in o.get("labels", {})]
+                self.assertEqual(len(labels), len(references) + len(existing_labels))
                 self.assertEqual(len(set(labels)), len({(o["group"], o["datasource"]["name"])
-                                                      for o in references}))
+                                                      for o in references} | set(existing_labels)))
                 for o in objects(exported["spec"]):
                     if "grafana.app/export-label" in o.get("labels", {}):
                         self.assertNotIn("datasource", o)
