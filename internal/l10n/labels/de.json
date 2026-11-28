@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "messages": {
+    "label-5f5e1adf7eb97d2a": {
+      "source_revision": "80942d0fa67bc6ceeed30145f35588e09d3ba44f269e538e7c04a49a87236213",
+      "translation": "# Zustand der PV-Anlage\n\nDiese Werte zeigen den Durchschnitt der besten N Monate. Im Zeitverlauf können sie Trends wie eine sinkende Stromproduktion aufzeigen. Die Mittelung der besten N Monate verringert den Einfluss wechselnder Wetterbedingungen, auch wenn das Wetter die Ergebnisse weiterhin beeinflusst.\n\nDie Werte können daher auf mögliche Probleme wie die Alterung oder den Ausfall von Modulen hinweisen."
+    },
+    "label-45960f8da292d6f5": {
+      "source_revision": "45960f8da292d6f5abf528cd78975c5b5f9ae7e83cd38cb1dd937c772810a3e0",
+      "translation": "$inverterPortalTitle"
+    },
+    "label-cf9377c93152b37e": {
+      "source_revision": "cf9377c93152b37ef2cdaeb7494710f253c15e8c5a90ab6a6ecdc6cba5b452e5",
+      "translation": "$loadpoint"
+    },
+    "label-ec34f7dc7601f82b": {
+      "source_revision": "ec34f7dc7601f82ba9cf1f99fc1484aaac131f27504941411f58e8a49c0a8b32",
+      "translation": "${__field.name}"
+    },
+    "label-d398b29d3dbbb9bf": {
+      "source_revision": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f",
+      "translation": "2023"
+    },
+    "label-6557739a67283a8d": {
+      "source_revision": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b",
+      "translation": "2024"
+    },
+    "label-b2b2f104d32c6389": {
+      "source_revision": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744",
+      "translation": "2025"
+    },
+    "label-158a323a7ba44870": {
+      "source_revision": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
+      "translation": "2026"
+    },
+    "label-5313e5bf17148de8": {
+      "source_revision": "5313e5bf17148de844ff74be3663d47c6e361ca469b30a36337701233c89a15e",
+      "translation": "2027"
+    },
+    "label-6ae9e4d22c4670b9": {
+      "source_revision": "6ae9e4d22c4670b9140fc378214b3274fb3f64d16058717f974515000680b24c",
+      "translation": "2028"
+    },
+    "label-8f0f97e140e126a4": {
+      "source_revision": "8f0f97e140e126a4404a09eb1e14a53b7c742701c4290a5d1702d14daec22ee8",
+      "translation": "2029"
+    },
+    "label-8e1f192fe25ad49b": {
+      "source_revision": "8e1f192fe25ad49be764c3f55c68beb32f7aa66f85344e026b76cfaaa1d3d88a",
+      "translation": "2030"
+    },
+    "label-d740238f374425d9": {
+      "source_revision": "d740238f374425d95f71dcd05dd1486800f0887790b992b74ef41fbb5c8e1167",
+      "translation": "2031"
+    },
+    "label-4432cb276ffc79e7": {
+      "source_revision": "4432cb276ffc79e796e2f86c4aabb5a223462ff45d089d30e5c78c38318c55cf",
+      "translation": "2032"
+    },
+    "label-9212e5e6ef410652": {
+      "source_revision": "9212e5e6ef4106525be27ac4fcde2db1aa65f4e706eb469cea7f0baec27dcc96",
+      "translation": "2033"
+    },
+    "label-bae9aa4081f87834": {
+      "source_revision": "bae9aa4081f8783457c6886580a4c8a41fc7a3cdfe070f4e6edc9d7fe9a27207",
+      "translation": "2034"
+    },
+    "label-c7c1b4da9b9f745d": {
+      "source_revision": "c7c1b4da9b9f745dff12aca04605cb7fb33baf4ba84c5b473b16ef1ed16f9c25",
+      "translation": "2035"
+    },
+    "label-035688c22d87ffbe": {
+      "source_revision": "035688c22d87ffbe6e9c592e1f88b8378f8014b1ddf950b8e0df8e5908a43a61",
+      "translation": "Aktive Phasen"
+    },
+    "label-49a2426e2b1f4df5": {
+      "source_revision": "49a2426e2b1f4df569121d453bbcfdd764569ef8d0b86096a7c9e98826a32ced",
+      "translation": "Tatsächliche PV-Leistung (15min-Mittel)"
+    },
+    "label-991043a1526866c5": {
+      "source_revision": "57a0aa93efed6334496a7bcc295fcedb7c9ff5c214915349375a57e5df6ae5ef",
+      "translation": "Tatsächliche PV-Leistung (1h-Mittel)"
+    },
+    "label-c146ec7b222e0938": {
+      "source_revision": "c146ec7b222e0938ed207199e6a3c0530db81c7cfc4dc6503e6e8c7dbf2f8fbd",
+      "translation": "Tatsächlicher PV-Ertrag"
+    },
+    "label-a1daf971a914baf7": {
+      "source_revision": "a1daf971a914baf7ec884a145901879af16fc4420e9a420afed77480a2d3371b",
+      "translation": "Tatsächliche Energie"
+    },
+    "label-aaaf2087c0bb0dfb": {
+      "source_revision": "aaaf2087c0bb0dfb66da83d3c3f468a30d3b5efb2cb2fb6db511bf2becee33a9",
+      "translation": "Tatsächlicher Ertrag und Prognose"
+    },
+    "label-0d4b06021856b085": {
+      "source_revision": "0d4b06021856b08510fde7070d20c9c57daa578772c4601def640a3813eee36b",
+      "translation": "Jährlicher PV-Ertrag"
+    },
+    "label-ae3c8482068a13df": {
+      "source_revision": "ae3c8482068a13dfe22b82070b9765719210aabe0d45eef17124ac43bbd3ea15",
+      "translation": "Jährliche Amortisationsrate des Speichers"
+    },
+    "label-b890d47c4610e355": {
+      "source_revision": "b890d47c4610e3554764fa1f40095f8b5f29a49e1b6e859ddcfbc6b8f029fd8a",
+      "translation": "Jährliche Netzeinspeisung"
+    },
+    "label-4f2c9dc5865784b2": {
+      "source_revision": "4f2c9dc5865784b2e69171defc44ec0a5601784b6ad8fce229095f259d276741",
+      "translation": "Jährlicher Netzbezug"
+    },
+    "label-86a612177586ce5b": {
+      "source_revision": "86a612177586ce5b871e4253229357a8d1e7bc29d8595109b07868f65c7fc2e9",
+      "translation": "Jährlicher Hausverbrauch"
+    },
+    "label-c7d95933f3c7ff57": {
+      "source_revision": "c7d95933f3c7ff575c2a1ffc5f477e337c582c10bf80e75a2ae5120e05521c37",
+      "translation": "Jährliche Amortisationsrate"
+    },
+    "label-9bc414fc3ab78ff9": {
+      "source_revision": "9bc414fc3ab78ff97c295805eca294fa485f42d98de6872943fa31d40506208e",
+      "translation": "Jährliche Betriebskosten (€)"
+    },
+    "label-fe9567bb099d5b6c": {
+      "source_revision": "fe9567bb099d5b6c8d3ceda21e13f684258b968dcb0084a33064a1b4308c7f0f",
+      "translation": "Auf ein Jahr hochgerechnete Speicherersparnis"
+    },
+    "label-371a7d462b8abddc": {
+      "source_revision": "371a7d462b8abddc418c523764987b502cb0fc320543cf5e37a1e61fe3c34449",
+      "translation": "Auf ein Jahr hochgerechneter Kapitalrückfluss"
+    },
+    "label-ec91626f958047bc": {
+      "source_revision": "ec91626f958047bcecf16d700d6341ceec7c6707031c2039f68c2c048b93465e",
+      "translation": "Auf ein Jahr hochgerechnete Vollzyklen"
+    },
+    "label-30edc47c24de2727": {
+      "source_revision": "30edc47c24de2727a86d50ba88c3516db28c0494a7c5f0b127e4329e855c6840",
+      "translation": "Autarkie"
+    },
+    "label-b38ae2c5b84529e8": {
+      "source_revision": "b38ae2c5b84529e8027b43a69c8ce9426a3cb081dae97b77bdcd2fdc5a9df742",
+      "translation": "Durchschnitt"
+    },
+    "label-afdd02c4fe8e8f1c": {
+      "source_revision": "afdd02c4fe8e8f1c31d6af7852a236d2b2927ee330fb2dfe3430368ca12c6636",
+      "translation": "Durchschnittlicher PV-Ertrag"
+    },
+    "label-dc9cf64a1b59bd01": {
+      "source_revision": "dc9cf64a1b59bd018880aab640d8a0b50ad04c43ccba32a2de03b793cbf58ec5",
+      "translation": "Durchschnittlicher Strompreis"
+    },
+    "label-b0f50d9f5a14b0b9": {
+      "source_revision": "b0f50d9f5a14b0b9d160b870c8c0a31f04c266f5c824968ede3c5f5c5d5895b4",
+      "translation": "Durchschnittlicher Energiepreis"
+    },
+    "label-9369585117f25db2": {
+      "source_revision": "9369585117f25db2891bb8f990854527cdef8cf58ce6a8724a8a80dc0cc20596",
+      "translation": "Durchschnittlicher maximaler SoC"
+    },
+    "label-dbad7b7a8c9fe819": {
+      "source_revision": "dbad7b7a8c9fe8190756f5b96632a7af8cdbb30b4c684625fa5d81056a738c91",
+      "translation": "Durchschnittlicher minimaler SoC"
+    },
+    "label-e1beda941b98f40a": {
+      "source_revision": "e1beda941b98f40a703bd57e3c92b62948468d92c5c09b43847c7f48e4fc2d37",
+      "translation": "Durchschnitt der besten 30 Tage pro Jahr"
+    },
+    "label-11f54f1b758df348": {
+      "source_revision": "11f54f1b758df34845714643f3867d7fd765a857fe99c3366b444f9b92ea0df6",
+      "translation": "Durchschnitt der besten 5 Tage pro Monat"
+    },
+    "label-caa1efc679769cf1": {
+      "source_revision": "caa1efc679769cf192c4b0d4253c7511343223f9718606c37728d12bc5777f27",
+      "translation": "Durchschnittspreis"
+    },
+    "label-38ba187d128d812e": {
+      "source_revision": "38ba187d128d812ef40a0a314eaa0b850cbc481c400086e3a59abf7e63139695",
+      "translation": "Durchschnittlicher Ladepreis je Ladevorgang"
+    },
+    "label-5c3de7b1325c346f": {
+      "source_revision": "5c3de7b1325c346f0a58047555f7faedc2ac30bb7fd9e5f746b52c2642dd185b",
+      "translation": "Durchschnittlicher Solaranteil je Ladevorgang"
+    },
+    "label-dfcb7c1619d5abd1": {
+      "source_revision": "dfcb7c1619d5abd12f2df162337eaaba53ebe837d8de991db4d4d8a958867815",
+      "translation": "Speicher"
+    },
+    "label-6745b45a8634fd3c": {
+      "source_revision": "6745b45a8634fd3c4eb1e0c7f0471861bde2b546601570446eb0bbfc82deddd1",
+      "translation": "Speicherkapazität (Wh)"
+    },
+    "label-1144228f1a3f9ed1": {
+      "source_revision": "1144228f1a3f9ed1e45d3f931337f33a3b1e761503052455e727037d5c0bb000",
+      "translation": "Speicherladung"
+    },
+    "label-b714197d86c58af6": {
+      "source_revision": "b714197d86c58af66fda0def37eabb7f72a967db839ab2a42021e828fca5aae9",
+      "translation": "Speicherentladung"
+    },
+    "label-d048f2d08d7a1574": {
+      "source_revision": "d048f2d08d7a157404320fa4b94c90750c0f96de812889fccf8b9594e4b69787",
+      "translation": "Speicherwirkungsgrad"
+    },
+    "label-2b1f304b8a24f461": {
+      "source_revision": "2b1f304b8a24f4616346e0ce540729cced1923cc2c209d023834154167b01d64",
+      "translation": "Speicherinvestition (€)"
+    },
+    "label-e8ffd83f3d1b11c2": {
+      "source_revision": "e8ffd83f3d1b11c232a4e8a889a4e6fbb263f22a4d5ba6587c8b70489f1eeb64",
+      "translation": "Speicherfüllstände"
+    },
+    "label-b636ee52e5220562": {
+      "source_revision": "b636ee52e522056219046738c87eca987f820a3344f61fd22fd2ff3583e8ab0e",
+      "translation": "Speicherverluste"
+    },
+    "label-c9cf41c65a4173ca": {
+      "source_revision": "c9cf41c65a4173cabb07bbe153c39f7071a20eed4d2e623f6b2db4893704c1b7",
+      "translation": "Speicheramortisation"
+    },
+    "label-6e14d4b3ad79b4d7": {
+      "source_revision": "6e14d4b3ad79b4d721039c76608239e501c8486b9b84466e451afe3678d1e992",
+      "translation": "Amortisationsdauer des Speichers"
+    },
+    "label-cef584ec9b3143d2": {
+      "source_revision": "cef584ec9b3143d25530518901dda7fff51946dfd925b38e91006e491f3275bb",
+      "translation": "Speicherleistung"
+    },
+    "label-5ddfd1921efbbdb6": {
+      "source_revision": "5ddfd1921efbbdb636340fb4930e6bc162f42d8119ceab04a65ded4fe1bd9158",
+      "translation": "Speichereigenverbrauch"
+    },
+    "label-8a3f04cce66b23d3": {
+      "source_revision": "8a3f04cce66b23d343d2d6216f79b0198a93b8e0723e70111f2242f4d6dc50c1",
+      "translation": "Speichereigenverbrauch"
+    },
+    "label-fc1838db2781372e": {
+      "source_revision": "fc1838db2781372e85d943f675824f436e6df469ea7fbc7711fd06ec8df129ef",
+      "translation": "Ladezustand des Speichers"
+    },
+    "label-7abe49d1f3485dec": {
+      "source_revision": "7abe49d1f3485decc239f2cc83b9bb56bb34889e8fc0ef1ff23e787719898695",
+      "translation": "Speicher: täglicher maximaler SoC"
+    },
+    "label-ee3df7a0f4fb2558": {
+      "source_revision": "ee3df7a0f4fb25584cbbd1ae41a3817522300ec6ad0f6473203242f0354c74ed",
+      "translation": "Speicher: täglicher minimaler SoC"
+    },
+    "label-b29b87729c42abab": {
+      "source_revision": "b29b87729c42ababcdd31c1d63a31cf8fa7813faec2aa03848f09dc58dd2df9a",
+      "translation": "Schwarz: Prioritäts-SoC-Schwelle für EVCC"
+    },
+    "label-66fdd1cc827faa02": {
+      "source_revision": "66fdd1cc827faa02d8700335ffaa50970bc940daa38b48cd85d7043e77edca7e",
+      "translation": "Puffer-SoC"
+    },
+    "label-e2487d5f4b3f8068": {
+      "source_revision": "e2487d5f4b3f8068c53ecf95a4a35b941c8630bd7673ef63254b4a6cfb4c2967",
+      "translation": "CO2"
+    },
+    "label-cab4f98514b58eef": {
+      "source_revision": "cab4f98514b58eef9dc02fb760a7f1cf2d46ab9189f4ba1955059b720b948854",
+      "translation": "Kapitalrückfluss"
+    },
+    "label-112521947089899b": {
+      "source_revision": "112521947089899b426d640a97bfd58a848da3f217b6d3ceb9a6e8d43679a6ef",
+      "translation": "Ladestrom je Phase: $loadpoint"
+    },
+    "label-2689d291c665007a": {
+      "source_revision": "2689d291c665007af67f365d8ba14695c84e278a3f6853fb2074ecc29e5685e2",
+      "translation": "Ladeleistung"
+    },
+    "label-c0a72ef8fcb55ec2": {
+      "source_revision": "c0a72ef8fcb55ec209db3abb108223a25a13860971c83d318f07c9a83d18329e",
+      "translation": "Ladeleistung: $loadpoint"
+    },
+    "label-e7b745550f483d27": {
+      "source_revision": "e7b745550f483d276253d016a4621ca9d0be630f5419ea6886570b68fd9a69bc",
+      "translation": "Ladeenergie — Ioniq 5"
+    },
+    "label-9b6efa3b94f2b9fa": {
+      "source_revision": "9b6efa3b94f2b9fac2d1270ec10cec2fe02474c9f23e733df1e2fe7b92a1d7a5",
+      "translation": "Ladeenergie — Tesla"
+    },
+    "label-ccd2e691bb6cd83c": {
+      "source_revision": "ccd2e691bb6cd83cdbaeb96d9f912a21e04e9d3abfe05522301c7b590ea17baa",
+      "translation": "Verbrennerverbrauch (l/100 km)"
+    },
+    "label-81e8828e7c63ac7d": {
+      "source_revision": "81e8828e7c63ac7d3337ed2ae2c14ec5c89a0f09585360f21f9892100115a32c",
+      "translation": "Kosten des Verbrennerfahrzeugs"
+    },
+    "label-36fad7931ef8cf03": {
+      "source_revision": "36fad7931ef8cf0312837feba838e8721fa10adff056bb72b9050e7c1dd28528",
+      "translation": "Verbrauch"
+    },
+    "label-2799d0fc192e7be0": {
+      "source_revision": "2799d0fc192e7be0962765b50ad8426777a93fab215b4b84d26a81d417dfdf1f",
+      "translation": "Verbrauchswerte sind erst nach mehreren Monaten aussagekräftig. Ladevorgänge außerhalb des überwachten Systems werden nicht erfasst, was die Ergebnisse verzerrt."
+    },
+    "label-ba9aaea99099b98b": {
+      "source_revision": "ba9aaea99099b98bcf8ef8060cc3a226a9b0f5db5b4ae26b79604e01a3178c79",
+      "translation": "Verbrauch — Ioniq 5"
+    },
+    "label-e61cb0cc9aa2c05a": {
+      "source_revision": "e61cb0cc9aa2c05a43e0205377de72c0521d2d48254b0e544f35f04fa15bf90e",
+      "translation": "Verbrauch — Tesla"
+    },
+    "label-b88fc5fc4765148e": {
+      "source_revision": "b88fc5fc4765148eb545962cddf4f19e4ca0380a533c047005f567a77695dcfd",
+      "translation": "Kosten"
+    },
+    "label-e8f5384384f1dc7e": {
+      "source_revision": "e8f5384384f1dc7ef1ef3a56f8d7a97b330f11d00addddb983363f9bd610e5ea",
+      "translation": "Aktueller Monat"
+    },
+    "label-e25e60b06c4a5e88": {
+      "source_revision": "e25e60b06c4a5e88ddaed974a4f2b0f5c0cc08aa1400bb8f3461e00c2a8ad063",
+      "translation": "Strom je Phase"
+    },
+    "label-07e958351b972afd": {
+      "source_revision": "07e958351b972afdab0021393c6aa88f1de1ebe16866d66c9ec34b88073b378a",
+      "translation": "Aktuelles Jahr"
+    },
+    "label-617cd318c32fb0cd": {
+      "source_revision": "617cd318c32fb0cd87f3fb9188630b1e641bc9dabb17a3764d6a8b4e37f1be81",
+      "translation": "Tägliche SoC-Aggregate außerhalb von 0–100% werden ausgeschlossen. Historische Aggregate enthalten ungültige Messwerte; für betroffene Tage wird hier kein gültiger Tagesextremwert angezeigt."
+    },
+    "label-a8ba87293f9520c9": {
+      "source_revision": "a8ba87293f9520c903090f8b6526c771793db7ac5cbb02d373b2c143238aaadb",
+      "translation": "Tagesaggregate werden einmal pro Tag gezählt. Tägliche SoC-Extremwerte außerhalb von 0–100% werden als ungültige Messwerte ausgeschlossen. Historische Energieaggregate weichen von Influx ab; siehe Validierungsbericht. Validierung für 2025: geladene Energie -2.68%, entladene Energie -3.92% gegenüber Influx. Die historische Aggregation enthält um den 26. Oktober einen Fehler bei Datum/Zeitstempel durch die Zeitumstellung; tägliche Vergleiche sind nicht als validiert zu betrachten."
+    },
+    "label-c7eef04fc74ff065": {
+      "source_revision": "c7eef04fc74ff065d6c90458aa310b2ca2aee2f3116bd48e94eaadcd217a7ac2",
+      "translation": "Tägliche Energiemengen"
+    },
+    "label-fa1a8ac61faaccc7": {
+      "source_revision": "fa1a8ac61faaccc7888229a13d64efb798954da7c03142356488cea0f9cdf6ae",
+      "translation": "Täglicher Energieverbrauch"
+    },
+    "label-e724719c77c3a86a": {
+      "source_revision": "e724719c77c3a86a094fd115e27bf80b0e25543a31b2d7246b242917d5f2f76b",
+      "translation": "Tägliche Energieerzeugung"
+    },
+    "label-3cec0f5144315a75": {
+      "source_revision": "3cec0f5144315a75ea3a7e0d056ee4d16fbeacced4e10bd02f4296443aad7ff4",
+      "translation": "Tägliche Energie Ø"
+    },
+    "label-b6b68f690301002d": {
+      "source_revision": "b6b68f690301002ded2ccf8443fff691614f078f07a9b35ee62f897936c44b35",
+      "translation": "Tägliche Extremwerte außerhalb von 0–100% werden als ungültige Messwerte ausgeschlossen. Ein Messwert pro Tag; Histogrammklassen je Monat."
+    },
+    "label-70d14876893e6218": {
+      "source_revision": "70d14876893e6218c62e1fe977ec37512ede3d466d568c074f8ee719994bcf9a",
+      "translation": "Täglich gemessener PV-Ertrag im Vergleich zur integrierten Prognoseenergie. Die Prognoseenergie integriert die im Tagesverlauf aufgezeichnete Prognoseleistung und beruht nicht auf einer vorab erstellten festen Prognose. Die heutigen Werte umfassen nur bereits abgeschlossene Messintervalle. Fehlende Prognosedaten bleiben leer."
+    },
+    "label-efbcf6de9ba981b1": {
+      "source_revision": "efbcf6de9ba981b1600115dbf89ea65e88f3cea38e9e2c7e65e0b5f13a8409ae",
+      "translation": "Tagessumme"
+    },
+    "label-a53bcafb67d960df": {
+      "source_revision": "a53bcafb67d960dfa5c39237f0ec8ed84f32b49ed717e09913441d86ebaa327a",
+      "translation": "Dashboards"
+    },
+    "label-99c40ab405926cb5": {
+      "source_revision": "99c40ab405926cb5ad1def9cff4d7ce624f8f8abfff4e85f655347fcb949d08e",
+      "translation": "Datum"
+    },
+    "label-d9233f8b359c5c99": {
+      "source_revision": "d9233f8b359c5c99e1909d3afa3c2a998c587fecb1a2ca6d66ac5d823d7356a5",
+      "translation": "Anzeigetext des Links zum Wechselrichterportal."
+    },
+    "label-9179bb6a52eb623d": {
+      "source_revision": "9179bb6a52eb623d5a662b1d19ad586238294bf73b9948bb7f4d6e4a006cab47",
+      "translation": "Strecke = maximaler minus minimaler täglicher Kilometerstand im gewählten Zeitraum. Mittelwerte je Ladevorgang sind zeitlich gemittelt und nicht energiegewichtet. Der Verbrauch umfasst Ladeverluste; nicht erfasste Ladevorgänge bleiben unberücksichtigt."
+    },
+    "label-58406adeb74d4175": {
+      "source_revision": "58406adeb74d4175ba60f63e7287d5454e34e744b124e523fd530f8c5558b821",
+      "translation": "Gefahrene Strecke"
+    },
+    "label-358c8f93b989a020": {
+      "source_revision": "358c8f93b989a020098225e06e3e6bdeddaa623383aaef31bc598779a77cacee",
+      "translation": "Gefahrene Strecke — Ioniq 5"
+    },
+    "label-018fcbb9e570157b": {
+      "source_revision": "018fcbb9e570157b66919013eb042fcb2b84f106b26aa53401e52fc9c4510eb1",
+      "translation": "Gefahrene Strecke — Tesla"
+    },
+    "label-e8f488f29dd1be06": {
+      "source_revision": "e8f488f29dd1be065e8bd7dd4957b0aa69a65bc114e30ad0f3affb92caaa388b",
+      "translation": "Die Strecke ist das monatliche Maximum minus dem Minimum der positiven täglichen Kilometerhöchststände, entsprechend der Influx-Methode. Monatliche Differenzen erfassen keine Fahrten über Monatsgrenzen hinweg."
+    },
+    "label-f098b9874c434e5b": {
+      "source_revision": "f098b9874c434e5b9c11a8c869e7a1f4813a2353aaaaded1de8494b8a8f53c2e",
+      "translation": "Fahrkosten mit PV"
+    },
+    "label-e5a8d9374203e4b3": {
+      "source_revision": "e5a8d9374203e4b3c047718ef6aa3de4afcdc1f97c7f25f967d9e4f9e77f49f7",
+      "translation": "Fahrkosten ohne PV"
+    },
+    "label-ebafc6ac6b54908e": {
+      "source_revision": "ebafc6ac6b54908ed3369315c3a7b5bb6ff230c70c278b347c25532364408c7e",
+      "translation": "Fahrkosten — $vehicle"
+    },
+    "label-96565a8d946da075": {
+      "source_revision": "96565a8d946da075d47664244ea7c4e578a00a0fe34452ae83a7730710cd7862",
+      "translation": "Dynamischer Energiepreis"
+    },
+    "label-c98552d0cd68d87e": {
+      "source_revision": "c98552d0cd68d87e8296f80e519a9a48aba2b6408a4a95500481a12be4b5e822",
+      "translation": "EVCC"
+    },
+    "label-6f58ac852439cba6": {
+      "source_revision": "6f58ac852439cba67da0c410450560be62639c987219ba3cb7858fafd2499d1d",
+      "translation": "EVCC-URL"
+    },
+    "label-205346b9391bbffa": {
+      "source_revision": "205346b9391bbffa7923a80038b6354d57f5ee07b66be4ee468b8b7b33496c43",
+      "translation": "EVCC: Gesamtzeitraum"
+    },
+    "label-7d2a87894e4fccf2": {
+      "source_revision": "7d2a87894e4fccf2066b507f3399f56ef212c552c5e03a8e6dbca1c0200acb57",
+      "translation": "EVCC: Monat"
+    },
+    "label-044635553d2bc71f": {
+      "source_revision": "044635553d2bc71f6f9d5fcc93c92c336ccbaf4c25c330a6e4b1db4ec36a01cd",
+      "translation": "EVCC: Heute"
+    },
+    "label-8a9d594a527b394f": {
+      "source_revision": "8a9d594a527b394fd5819921222db288d5df83b497f988b2363a57abfe43a97e",
+      "translation": "EVCC: Heute - Details"
+    },
+    "label-abb89e326a4f4e28": {
+      "source_revision": "abb89e326a4f4e28b564a8170253d112422c61ed7bebc4b981b2d6ad285eda44",
+      "translation": "EVCC: Heute - Mobil"
+    },
+    "label-fc2f064867a07ffe": {
+      "source_revision": "fc2f064867a07ffe264857d2271302cc58a503481899cd748bbbd629f9553936",
+      "translation": "EVCC: Jahr"
+    },
+    "label-5f3ff85308cc5ca8": {
+      "source_revision": "86cb6f1eaeca52ab68858d4a04dba18a40170187ee56c57c68f427fbc23d5e5f",
+      "translation": "Effektiver Strompreis"
+    },
+    "label-2271b9047020b6ef": {
+      "source_revision": "2271b9047020b6ef8e29ab36ab6ad18304df34d3336bd7efa8b55531a21d6a32",
+      "translation": "Effektiver Energiepreis"
+    },
+    "label-39be09a51681cc3d": {
+      "source_revision": "39be09a51681cc3debbe7d0fedae4310cba96656413b18044544d481bcf87d05",
+      "translation": "Effektiver Bezugspreis"
+    },
+    "label-12de0e28445cd335": {
+      "source_revision": "12de0e28445cd335fb8b7851dac0ed8d2477541d1b92f2c6595558aa2fcb4f6f",
+      "translation": "Strombilanz"
+    },
+    "label-224b78c880a817cc": {
+      "source_revision": "224b78c880a817cc43a8c325e9f3ff33fae5779514c4253f84479a793a2fab71",
+      "translation": "Stromkostenbilanz"
+    },
+    "label-d3d5944d4e669b01": {
+      "source_revision": "d3d5944d4e669b01f82fad414bbc1506f235b48ba1767aeae8f3abf66a226883",
+      "translation": "Stromkosten"
+    },
+    "label-6eb6865af7aaa690": {
+      "source_revision": "6eb6865af7aaa69068ba25084378f3fa40bfcd31c810280f425fe18009ff4665",
+      "translation": "Stromkostenbilanz"
+    },
+    "label-c9014c1307e6626e": {
+      "source_revision": "c9014c1307e6626e9b22d4c53d55a2c92f2385ed27f4531a790fe99324869ccc",
+      "translation": "Strompreise"
+    },
+    "label-f2fcd3f7dccadd19": {
+      "source_revision": "f2fcd3f7dccadd194c4c5a54a5102c9559487743ac236a6236301e4418d0dd7c",
+      "translation": "Energie"
+    },
+    "label-b81df664942db7f3": {
+      "source_revision": "b81df664942db7f3e5f75070c17b5dbaca35ee68b3355dfe9df4da0fbf9d0c29",
+      "translation": "Abtastintervall für die Energieberechnung. Empfohlen wird mindestens das Doppelte des EVCC-Abfrageintervalls. Ein Wert von 30s entspricht beispielsweise einem EVCC-Abfrageintervall von 15s."
+    },
+    "label-25dfa39d16a00d52": {
+      "source_revision": "25dfa39d16a00d525960ba61a42b4996446db4e599ac4df2e129334c0827000a",
+      "translation": "Geladene Energie"
+    },
+    "label-78a2bcea46f735c1": {
+      "source_revision": "78a2bcea46f735c17bf6169e9543eac9b14ae6dedcbb6531061c1291ba2cfda1",
+      "translation": "Energiekosten"
+    },
+    "label-da5e11271d89e40a": {
+      "source_revision": "da5e11271d89e40a2dcf2c05fbe738039e95c565dba8021e80b42f7c3548dfa1",
+      "translation": "Energiekosten ohne PV"
+    },
+    "label-3ae2f07164941872": {
+      "source_revision": "3ae2f0716494187257c8a7b3337dca995a2fc1fb8cca7d1e5126cf42b8ec8b59",
+      "translation": "Entladene Energie"
+    },
+    "label-24bc79e87c75fd78": {
+      "source_revision": "24bc79e87c75fd78aeff7d635923074e4f61c84ee23bc917c2e8cf175345131a",
+      "translation": "Geschätzter Verbrauch"
+    },
+    "label-b92a4940060893e9": {
+      "source_revision": "a77e9cfaf638a11f28791f3525b3b14ddf82463133de432ce3223ce5eac206f0",
+      "translation": "Geschätzte Bezugskosten zum Durchschnittstarif"
+    },
+    "label-602e7e78392f9d2c": {
+      "source_revision": "602e7e78392f9d2c6a7abc17b95ab3a81739bf8617a0cf9a8757ed40e5b248e3",
+      "translation": "Ausgeschlossene AUX-Geräte"
+    },
+    "label-84d83a58da58b9dc": {
+      "source_revision": "84d83a58da58b9dc65d30056a6a9c320ae06133475e3409baf5a33415f0c6ede",
+      "translation": "Ausgeschlossene EXT-Geräte"
+    },
+    "label-18db05da7ba7dcc4": {
+      "source_revision": "18db05da7ba7dcc4a4b6920ddf760b718c4ec6af0504f790499a0098a20334e7",
+      "translation": "Ausgeschlossene AUX-Geräte"
+    },
+    "label-325a003f29be202e": {
+      "source_revision": "325a003f29be202e5ca16861da13bfe71aa7e50aeeab05dbb581df8cd708a684",
+      "translation": "Ausgeschlossene Verbraucher"
+    },
+    "label-201bbbed8bc34b7b": {
+      "source_revision": "201bbbed8bc34b7b54044c8fc29b18f3c589275f8071d931b5b6594e289a4ae3",
+      "translation": "Ausgeschlossene EXT-Geräte"
+    },
+    "label-3fa54ab4a4a9df97": {
+      "source_revision": "3fa54ab4a4a9df97fb31ec40bff2eabd5baebcb344e9cd9b76e1d425e7e20e69",
+      "translation": "Ausgeschlossene Ladepunkte"
+    },
+    "label-c977c4b1ae900677": {
+      "source_revision": "c977c4b1ae90067787d2523b71279197661c47621ce80710d733003d74196997",
+      "translation": "Ausgeschlossene Fahrzeuge"
+    },
+    "label-32a28ee759700bc5": {
+      "source_revision": "32a28ee759700bc565527f0c102bcf47787b30dc7ae4dab124429a02e930b5bd",
+      "translation": "Einspeiseerlöse"
+    },
+    "label-614e14f791b09ff0": {
+      "source_revision": "614e14f791b09ff09d4d7280d9463713d1b792b59503cf0ca883a614a5d4cde4",
+      "translation": "Finanzen"
+    },
+    "label-75205de8b342f506": {
+      "source_revision": "75205de8b342f506fdd229684a517db210b7517337d734f11bfb7ac6d8b52cab",
+      "translation": "Prognose"
+    },
+    "label-ddb394d466f690d7": {
+      "source_revision": "ddb394d466f690d7df0fdfd5457c455c47f44170761b482aa3538a8a903f218a",
+      "translation": "Prognostizierte PV-Leistung"
+    },
+    "label-430e8fe5e3cf11bd": {
+      "source_revision": "430e8fe5e3cf11bd90457efa3a7ab0bdad81b976fec5730cb63840c4aa617ffb",
+      "translation": "Prognostizierte Energie"
+    },
+    "label-ae88dda56aea379a": {
+      "source_revision": "ae88dda56aea379a6a4b4611ec2eab990d5c720d0eaa06ad9288f7886507c846",
+      "translation": "Kraftstoffpreis (€/l)"
+    },
+    "label-7d2b223e31896061": {
+      "source_revision": "7d2b223e318960618c38b881e8c1d98646a57052aa91ec30aa3402f850ed4a37",
+      "translation": "Grünstromanteil"
+    },
+    "label-0d7d12ac624c66e6": {
+      "source_revision": "0d7d12ac624c66e687f98a68ce621c8a44531d5da1db7d0005aa215e2f1d964f",
+      "translation": "Netz"
+    },
+    "label-221debb95ae20364": {
+      "source_revision": "221debb95ae20364ef3e6e8841e8ebe8a47bad235e899077814824bbaad114a9",
+      "translation": "Netzbezug"
+    },
+    "label-c4fc5e4c0340d3ae": {
+      "source_revision": "c4fc5e4c0340d3ae96c0fdd316740ed958ee50d485f9b6ed2542b2770025eeba",
+      "translation": "Netzbezug Ø"
+    },
+    "label-2492b77eea86cc8f": {
+      "source_revision": "2492b77eea86cc8f5af094982793dc0a85aa3ad6d6e533ce3235821e04ae178a",
+      "translation": "Netzeinspeisung"
+    },
+    "label-00a10dbbe6c739b6": {
+      "source_revision": "00a10dbbe6c739b6c1feda120e90f09894e8ae3a41f166c727a8e1253451e478",
+      "translation": "Netzeinspeisung Ø"
+    },
+    "label-b8390ab866e136dc": {
+      "source_revision": "b8390ab866e136dc5328a392ce108a75b20bdd620313db1c21b2ebefca1b7ff3",
+      "translation": "Netzbezug"
+    },
+    "label-5a6afdc3b281f94c": {
+      "source_revision": "5a6afdc3b281f94ceb75202584d6c12d0cedcaa60ef2454699fcd3aa97b6034c",
+      "translation": "Netzbezugskosten"
+    },
+    "label-5b2391a42588e939": {
+      "source_revision": "5b2391a42588e93936e72682411ad5e9dd17a25715460c1ba1b3d20ae678bbe2",
+      "translation": "Tage mit höchstem PV-Ertrag"
+    },
+    "label-03865fa1c47518d1": {
+      "source_revision": "03865fa1c47518d1fc4bd48f57fb8c13cdc965d4143f8d5a2326d929cdd63a34",
+      "translation": "Tage mit höchster Netzeinspeisung"
+    },
+    "label-ee525824a08d23f6": {
+      "source_revision": "ee525824a08d23f6be7d8c55a9f09f70141b44eec6b3107bba9e7dc34cc673b5",
+      "translation": "Tage mit höchstem Hausverbrauch"
+    },
+    "label-3a78695388b38b5c": {
+      "source_revision": "3a78695388b38b5cceefaf6796b0137877514593543b91af2752d5a17e3d736c",
+      "translation": "Haus"
+    },
+    "label-02c8ac05dc176386": {
+      "source_revision": "02c8ac05dc176386c7c5b51e6b6d9dc4d0044ff5d2b0249c0a58dd4f33b37abd",
+      "translation": "Hausverbrauch"
+    },
+    "label-1e419a64501225e8": {
+      "source_revision": "1e419a64501225e88198132c34ea07d0358f1db039354f9cbed54af8cc860a54",
+      "translation": "Der Hausgesamtverbrauch abzüglich der aufgeführten Geräte wird als Sonstige Verbraucher angezeigt. Für Monate ohne Gerätemessungen bleibt der gesamte Hausverbrauch unter Sonstige Verbraucher erhalten."
+    },
+    "label-0ffee1e116d6e1c5": {
+      "source_revision": "0ffee1e116d6e1c52c0d32a8702c8a2360d98ed8a289c523642263375a3f7303",
+      "translation": "Haus Ø"
+    },
+    "label-850b964d712270c9": {
+      "source_revision": "850b964d712270c9ef763ca7f6906527c1f8daaa017c094c010aeaf0888db94a",
+      "translation": "Haus: Energieverbrauch"
+    },
+    "label-5a33193ce4fe20a1": {
+      "source_revision": "5a33193ce4fe20a174184abf0e06d302eb565a9462a4d12da07b42dac2778626",
+      "translation": "Haus: Energieverteilung"
+    },
+    "label-cf9071106c5e4910": {
+      "source_revision": "cf9071106c5e491087208eccdb33eb7b9a9cab320fa8826c4ff6e58f0e6c22ba",
+      "translation": "Haus: aktuelle Leistungen"
+    },
+    "label-777c2eb7a50e3990": {
+      "source_revision": "777c2eb7a50e39909d9ee325cfa3113f6fcb6ce87afc46bfe58e173d31b71904",
+      "translation": "Haus: tägliche Energieverteilung"
+    },
+    "label-ebd56b88084e750f": {
+      "source_revision": "ebd56b88084e750f5071525b56e9e9656e0007766c819ee6d15d4f4f63f20e59",
+      "translation": "Haus: Energieverteilung"
+    },
+    "label-b48d51a5094bebe9": {
+      "source_revision": "b48d51a5094bebe90d76dadaef5041783a5fd594df48c9fc5e40476387eb8033",
+      "translation": "Haus: Energieverteilung"
+    },
+    "label-9ca54f6524c2e9b6": {
+      "source_revision": "9ca54f6524c2e9b610b30c4e39a06a3677e3e0994c86383e141834fde94c80fc",
+      "translation": "Haus: stündliche Energieverteilung"
+    },
+    "label-fc2b007cebf2cbd8": {
+      "source_revision": "fc2b007cebf2cbd8d496cbaec47178a21e64433a358b940d0dccbdac0a41b4e2",
+      "translation": "Haus: Leistungen"
+    },
+    "label-71f5809585dac91a": {
+      "source_revision": "71f5809585dac91ae2ba4c56f2fd011b36dbb0214c9530d3ecd78afd7b4f5ec9",
+      "translation": "Installierte Leistung in Wp"
+    },
+    "label-2bf1b0458a732236": {
+      "source_revision": "2bf1b0458a7322365ffd99b54e719b3866e87e6f7827276e05a9956c21f38023",
+      "translation": "Installierte Leistung aller Solarmodule in Wp"
+    },
+    "label-7ed335c2e034b3d8": {
+      "source_revision": "7ed335c2e034b3d891069e83acd7f0b21d2c3061c916866f662f0093122b8881",
+      "translation": "Wechselrichterportal-URL"
+    },
+    "label-b176c33745fa98d4": {
+      "source_revision": "b176c33745fa98d424320acd67183bd7d8b9bcadee14fdebb53adee008bc5cd8",
+      "translation": "Wechselrichterportal-Beschriftung"
+    },
+    "label-b062bf5f99708931": {
+      "source_revision": "b062bf5f99708931f2272eed1326eb622fdae693499ce465819093934ce34cc2",
+      "translation": "Ioniq 5"
+    },
+    "label-5bfb14769ec0a645": {
+      "source_revision": "5bfb14769ec0a6457ebff45a228b464738eeea05a2bed636de90d805b5e04f40",
+      "translation": "Kennzahlen"
+    },
+    "label-0bc9fbe8e542ded4": {
+      "source_revision": "0bc9fbe8e542ded46516ae680f899bc2d023ef04194712e5b9b29356f37ada44",
+      "translation": "L1 Strom"
+    },
+    "label-2a73ac0d17386e8b": {
+      "source_revision": "2a73ac0d17386e8b30e6ba43afa4aee70956d6e5fab649aba8f766f47751252d",
+      "translation": "L1 Leistung"
+    },
+    "label-ef045d5c0b34f087": {
+      "source_revision": "ef045d5c0b34f0874e78580acb08a72b52d6ebb69ff885484282d195a5e81f72",
+      "translation": "L2 Strom"
+    },
+    "label-4a421a3faf1073c4": {
+      "source_revision": "4a421a3faf1073c46330ddc42c120b3ca7bce47d4b4c15b1d32b1f481c614137",
+      "translation": "L2 Leistung"
+    },
+    "label-2dec881486e519fb": {
+      "source_revision": "2dec881486e519fbd30984c86dcf3b6776f1e0278d6a791729ff8a7690cfe182",
+      "translation": "L3 Strom"
+    },
+    "label-9d3ce1510b92e981": {
+      "source_revision": "9d3ce1510b92e9814edd5e2ffe58eff06eb10e011ec7b9907b652e2c0c5bc9d0",
+      "translation": "L3 Leistung"
+    },
+    "label-b27e31d9ef70625c": {
+      "source_revision": "b27e31d9ef70625c9f5c7efec461fedbe26cc4e85541eca094d413822c7d24f5",
+      "translation": "Letzter Monat"
+    },
+    "label-79dbadfafdf492f1": {
+      "source_revision": "79dbadfafdf492f19f8a5c3fa9f729ac077af2fa19cf41ee0cff090a37032e0f",
+      "translation": "Lineare Hochrechnung auf ein Jahr anhand der Tage mit positivem Hausverbrauch. Unvollständige Jahre sind saisonal verzerrt. Die Amortisation ist eine Schätzung. Bei jährlichen Einsparungen von null oder weniger wird keine endliche Amortisationsdauer angezeigt."
+    },
+    "label-122ef65c86ddde82": {
+      "source_revision": "122ef65c86ddde82c3102dbbc2c865f95b1c2d8e618137ad369f704b03de30b5",
+      "translation": "Liste der AUX-Geräte, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft.\n\nBeispiele:\n\nKeine Einträge: /^none$/\n'Ground Floor' ausschließen: /^Ground Floor$/\n'Ground Floor' und 'First Floor' ausschließen: /^Ground Floor$|^First Floor$/\nAlles ausschließen, was mit 'Distributor' beginnt: /^Distributor.*$/"
+    },
+    "label-1d85b14250b508bf": {
+      "source_revision": "1d85b14250b508bfc6d1fc7a54cec4746ea6dc7f7db345b808ab88f45c9b95c3",
+      "translation": "Liste der EXT-Geräte, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft.\n\nBeispiele:\n\nKeine Einträge: /^none$/\n'Ground Floor' ausschließen: /^Ground Floor$/\n'Ground Floor' und 'First Floor' ausschließen: /^Ground Floor$|^First Floor$/\nAlles ausschließen, was mit 'Distributor' beginnt: /^Distributor.*$/"
+    },
+    "label-25a11a5c67599404": {
+      "source_revision": "25a11a5c675994046041aec602a3cfb803d78a8783b3bbb2127fc641d37e61c7",
+      "translation": "Liste der AUX-Geräte, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft."
+    },
+    "label-875a0c3d27026bc0": {
+      "source_revision": "875a0c3d27026bc08e703bae410f9eba272b2607c70db69a177b42ee0a089a2a",
+      "translation": "Liste der Verbraucher, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft."
+    },
+    "label-b27ec4efc3393160": {
+      "source_revision": "b27ec4efc3393160cd9304f344eb84058f84585e316818e4ff087535316c81d0",
+      "translation": "Liste der Verbraucher, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft.\n\nBeispiele:\n\nKeine Einträge: /^none$/\n'Ground Floor' ausschließen: /^Ground Floor$/\n'Ground Floor' und 'First Floor' ausschließen: /^Ground Floor$|^First Floor$/\nAlles ausschließen, was mit 'Distributor' beginnt: /^Distributor.*$/"
+    },
+    "label-2c4e667444b98642": {
+      "source_revision": "2c4e667444b98642a3d972c8759fb80292e7551e7eba397864df2723c928d98c",
+      "translation": "Liste der EXT-Geräte, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft."
+    },
+    "label-500962bcc63642be": {
+      "source_revision": "500962bcc63642be37e7f710812fcad3047c518bd3550f122c030c1805dfefef",
+      "translation": "Liste der Ladepunkte, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft.\n\nBeispiele:\n\nKeine Einträge: ^none$\n'Garage' ausschließen: ^Garage$\n'Garage' und 'Parking Spot' ausschließen: ^Garage$|^Parking Spot$\nAlles ausschließen, was mit 'foo' beginnt: ^foo.*$"
+    },
+    "label-33d86a1c06a2115c": {
+      "source_revision": "33d86a1c06a2115caeb5f1883ae98a20185a1983f5908a25fe8d3e6bbd557269",
+      "translation": "Liste der Fahrzeuge, die NICHT angezeigt werden sollen. Dieses Feld erfordert einen regulären Ausdruck und darf nicht leer sein. Wenn keine Einträge ausgeschlossen werden sollen, verwenden Sie einen regulären Ausdruck, der auf keinen Eintrag zutrifft.\n\nBeispiele:\n\nKeine Einträge: ^none$\n'Garage' ausschließen: ^Garage$\n'Garage' und 'Parking Spot' ausschließen: ^Garage$|^Parking Spot$\nFahrzeuge ausschließen, deren Name auf '(offline)' endet: ^.*\\(offline\\)$"
+    },
+    "label-e688689b7b42eb4e": {
+      "source_revision": "e688689b7b42eb4e40c1ae93dc75d81bce1a737e9dac2a2b07ce1730129ca73d",
+      "translation": "Ladepunkt"
+    },
+    "label-a1943fa4205d3f8c": {
+      "source_revision": "a1943fa4205d3f8cabfb9a818fa6fe0e3405cd94660316dfc746a83a6fe24308",
+      "translation": "Ladepunkte"
+    },
+    "label-a1a5936d3b0f8a69": {
+      "source_revision": "a1a5936d3b0f8a69fd62c91ed9990d3bd414c5e78c603e2837c65c9f46a93eb8",
+      "translation": "Max"
+    },
+    "label-9950e8989a7c1bd0": {
+      "source_revision": "9950e8989a7c1bd0512b64df38f259ad375dfea46276613b80f7ec22a73ea069",
+      "translation": "Höchstpreis"
+    },
+    "label-734b28c1ece54994": {
+      "source_revision": "734b28c1ece549949a7d21245f1bac0a353853087dba23af874cb5fa4ed468c9",
+      "translation": "Maximale Leistungsgrenze / W"
+    },
+    "label-6622f04b8b29e20e": {
+      "source_revision": "6622f04b8b29e20eb5a3bad3a77c63f130906c77448bc3f76dfc28def05eb5c4",
+      "translation": "Erfasste Tage"
+    },
+    "label-dea79332147ffe1f": {
+      "source_revision": "dea79332147ffe1fb2a81cf9a5bdf0066ddcc625699996ede0ce140e5cb004b1",
+      "translation": "Min"
+    },
+    "label-29008d9de4fb9925": {
+      "source_revision": "29008d9de4fb9925b93c297f3ed084ac6471a08a8f99072eacb0a2d148b2ffca",
+      "translation": "Mindestpreis"
+    },
+    "label-310ca503ef36f177": {
+      "source_revision": "310ca503ef36f177ddbc760463fcaec1edc6eca12bfd590ad7bb244b31e59543",
+      "translation": "Monat"
+    },
+    "label-afd0d421fe57f431": {
+      "source_revision": "afd0d421fe57f43117d22bb630595fe91855e059cc96d704d785295edb5e3628",
+      "translation": "Vorletzter Monat"
+    },
+    "label-5ff2ed0601c93a4a": {
+      "source_revision": "5ff2ed0601c93a4ac67b3008d0fc81d4bfb5803071806fb031924361b4a96701",
+      "translation": "Monatlicher PV-Ertrag nach Jahr"
+    },
+    "label-524ae468d70fa73b": {
+      "source_revision": "524ae468d70fa73baf4f7ec17da69d8160fc9c0eefff7d9534cbfee3cac261ff",
+      "translation": "Monatlicher Speicherwirkungsgrad"
+    },
+    "label-fe0a6c15cd1df304": {
+      "source_revision": "fe0a6c15cd1df304cbc74ed54542a44bdd1a81b0adbfc423cbb3bc762069a5ac",
+      "translation": "Monatliche Speicherenergie"
+    },
+    "label-fb89ce310766290b": {
+      "source_revision": "fb89ce310766290bbd2ff77a54b7b342f62cc8f2103bef6f22af527381a8dc7e",
+      "translation": "Monatlicher Verbrauch (kWh/100 km)"
+    },
+    "label-e5e44834cb24cb73": {
+      "source_revision": "e5e44834cb24cb7387647e69b9a5856322aabcacb2cf3d3db13e8521a704adac",
+      "translation": "Monatliche Fahrstrecke"
+    },
+    "label-dca5b0cc934b06aa": {
+      "source_revision": "dca5b0cc934b06aaedb28b6c821071b0c267341f056583b386ba717247afab81",
+      "translation": "Monatliche Stromkosten"
+    },
+    "label-fb9c11c9a8922b0b": {
+      "source_revision": "fb9c11c9a8922b0bf8254287f355d5563affc26ce4553df1d1f2b34083676277",
+      "translation": "Monatliche Energiemengen (eine Abfrage)"
+    },
+    "label-ef4617b2379b83f2": {
+      "source_revision": "ef4617b2379b83f2c1fd2703e3d83a09e8f56ca3e0cc71693586f35a11b75967",
+      "translation": "Monatliche Netzeinspeisung nach Jahr"
+    },
+    "label-7b6e1258e5a96215": {
+      "source_revision": "7b6e1258e5a962154e263bd0f3c26382947ed6b0bc17819c48c3eab48e5dd94e",
+      "translation": "Monatlicher Netzbezug nach Jahr"
+    },
+    "label-e13ae4a91351d9d5": {
+      "source_revision": "e13ae4a91351d9d5da400f6fd4cbea6f4d6e97b9ebd3595ec08360556f43a072",
+      "translation": "Monatlicher Hausverbrauch nach Jahr"
+    },
+    "label-45af98479d2151f2": {
+      "source_revision": "45af98479d2151f246a17995f33e29b67f389546ac12e129266908e32b9a9910",
+      "translation": "Monatliche Fahrzeugladeenergie"
+    },
+    "label-315ab5b149a603f2": {
+      "source_revision": "315ab5b149a603f2cf3b9ac51aebda4c90e80236f9a64c849c024ac5109dd49e",
+      "translation": "Weitere Details..."
+    },
+    "label-d230433dc70fe2d8": {
+      "source_revision": "d230433dc70fe2d847d5422eb6a687563631bd9c92a8f2c4ebb751115396bd9e",
+      "translation": "Weitere Details: Hausverbrauch"
+    },
+    "label-129cc867e19b821d": {
+      "source_revision": "129cc867e19b821dac68266edefb6904c7045fafd4c334154e19bd88a3c7ccc5",
+      "translation": "Nettokosten"
+    },
+    "label-d5913070030e3a3c": {
+      "source_revision": "d5913070030e3a3c532399c8418ad23474f9833759afd62a18a4bb4b8c5008d3",
+      "translation": "Nettoenergiekosten"
+    },
+    "label-4d90cc6c2d8f80e5": {
+      "source_revision": "4d90cc6c2d8f80e5a7f3b9af88af70e71e679a48d43c50b4ab0b1b7739859225",
+      "translation": "Nettoerlös"
+    },
+    "label-8e3a27f3e3e36815": {
+      "source_revision": "8e3a27f3e3e3681531d8ae3a723d038394f3efbcd89c617a15c7e507cd64e1c1",
+      "translation": "Anzahl aktiver Phasen: $loadpoint"
+    },
+    "label-a1f920cf9fc6760c": {
+      "source_revision": "a1f920cf9fc6760c59392e9b649c86c38e24effa14b3ffafa7ee1174d386577f",
+      "translation": "Kilometerstand — Ioniq 5"
+    },
+    "label-4e60e630551b91c9": {
+      "source_revision": "4e60e630551b91c9fd749c4f9ad55ce7f6b468c3ac2a28954ab262a58fac3ce7",
+      "translation": "Kilometerstand — Tesla"
+    },
+    "label-88f7b6d26c18428b": {
+      "source_revision": "88f7b6d26c18428b2605a130e9eae03d3c057a8f677629d0e4e37ae7b9fa2845",
+      "translation": "Sonstige Verbraucher"
+    },
+    "label-3428cf4ba4e41e77": {
+      "source_revision": "3428cf4ba4e41e779be07f7ec020193f6fb85ec8209c6f53d9999585fb5e285a",
+      "translation": "PV"
+    },
+    "label-c6fbbe8194daab0f": {
+      "source_revision": "c6fbbe8194daab0f1c4255a59cff06ad7f79db8aaffb94167777b8afdbf2b0f7",
+      "translation": "PV heute"
+    },
+    "label-71a00f14aee3bfc8": {
+      "source_revision": "71a00f14aee3bfc857e06666bed6edbfec3f2b5a7a594db1b0555e4010c26fe1",
+      "translation": "PV-Prognose"
+    },
+    "label-79851400db66e8dd": {
+      "source_revision": "79851400db66e8ddecf29a702fc61904d31d9212b90fbcf2912501309ab41247",
+      "translation": "PV-Investition (€)"
+    },
+    "label-6ba500fa4f533813": {
+      "source_revision": "6ba500fa4f533813e7c34c57c83c7a9d2e43049eb6d68115ae38fc925bceb75c",
+      "translation": "PV-Amortisation"
+    },
+    "label-89f8f4e6348bc9af": {
+      "source_revision": "89f8f4e6348bc9afaeddf38fb45ad0743b218369afd7a097d86086a82a9789aa",
+      "translation": "PV-Ertrag"
+    },
+    "label-fa9630c58156a6fa": {
+      "source_revision": "fa9630c58156a6fa92d35019eaf126d6c4d81573d757f1005bc2b73ceae2ddc4",
+      "translation": "PV Ø"
+    },
+    "label-7082cba27deb33f8": {
+      "source_revision": "7082cba27deb33f8f9f23864f50674391c960c81c81f4b8623e0e7e70534d5ab",
+      "translation": "Amortisationsdauer"
+    },
+    "label-a26179d7cf8e9518": {
+      "source_revision": "a26179d7cf8e95184a22d0139751532330254a718c3ad5884a943307271b7206",
+      "translation": "Leistung je Phase"
+    },
+    "label-3286cc91e59c5ab0": {
+      "source_revision": "3286cc91e59c5ab0191b8c95783bb65cd434e8f0c329936ae335a171cb9b4976",
+      "translation": "Leistungen"
+    },
+    "label-91e33e3ba5c1ca1a": {
+      "source_revision": "91e33e3ba5c1ca1a44ac33e31a28bd20144910e2c1ffa596d1e009acd64a57af",
+      "translation": "Vorjahr"
+    },
+    "label-93c91c851e7acc17": {
+      "source_revision": "93c91c851e7acc17d881c9b89ea954be1183070254014be03a93d169cf52dbbd",
+      "translation": "Preis"
+    },
+    "label-79d8774dd490b9a8": {
+      "source_revision": "79d8774dd490b9a8d57bcc98af20ccdd6f6f9e5d46d3fd897ee71df8626483f1",
+      "translation": "Preisreduktion durch dynamischen Tarif"
+    },
+    "label-5aa1f81086040680": {
+      "source_revision": "5aa1f810860406806d1802e2808a879a9a0b0e84701a78ea6ac3335074415492",
+      "translation": "Preisintervall"
+    },
+    "label-deb3291567b298c9": {
+      "source_revision": "deb3291567b298c9ceb0ff23746acbea49fb870a270222edc5198f1100636f50",
+      "translation": "Prioritäts-SoC"
+    },
+    "label-5fa14d9aa5232fc0": {
+      "source_revision": "5fa14d9aa5232fc0768296f8f313c29cee57f9543bb7a03341a239814a7becd4",
+      "translation": "Bezugsmenge"
+    },
+    "label-550109fcb8c1d48c": {
+      "source_revision": "550109fcb8c1d48cf6b5262f6eda5ae4843bfb28f45be0f3b4cea7b35ad16191",
+      "translation": "Bezogene Netzenergie"
+    },
+    "label-3949056ca52e243c": {
+      "source_revision": "3949056ca52e243c55512e4d7235a594e0552e9b84c7bd10eb377684c17438e3",
+      "translation": "Regulärer Ausdruck für auszuschließende Namen. Mit ^none$ wird nichts ausgeschlossen; keine umschließenden Schrägstriche verwenden."
+    },
+    "label-9bb0e72acdcca873": {
+      "source_revision": "9bb0e72acdcca873de333bc884919da98d9b8d801cfdd0c9d92404039b1ceb27",
+      "translation": "Regulärer Ausdruck für auszuschließende Namen; mit ^none$ wird nichts ausgeschlossen. Keine umschließenden Schrägstriche verwenden."
+    },
+    "label-1eaec50f25b44557": {
+      "source_revision": "1eaec50f25b44557e52d7b4f2b23085c6d556ea83ea73b1c6e7ca7775337ab24",
+      "translation": "Abtastintervall"
+    },
+    "label-5d6fd921df678be4": {
+      "source_revision": "5d6fd921df678be499714c0f866343860ebfff5972c646577fde0836a208e96a",
+      "translation": "Ersparnis durch dynamischen Tarif"
+    },
+    "label-c47eb133e9d00b4f": {
+      "source_revision": "c47eb133e9d00b4f39edae370dee59ded0363749221446b5f1f1e6709f043f6a",
+      "translation": "Ersparnis durch PV"
+    },
+    "label-a6223e9efc89d5b3": {
+      "source_revision": "a6223e9efc89d5b3d8de7d1c7d38f0251b68de1b6dc347620a52a55bb5f19973",
+      "translation": "Ersparnis gegenüber Verbrenner"
+    },
+    "label-9360c1ad72f5bd01": {
+      "source_revision": "9360c1ad72f5bd01110ce013c2c2b4136ee107f01ce51261c926dac0ce7eee54",
+      "translation": "Eigenverbrauch"
+    },
+    "label-7e5033db5aa722e8": {
+      "source_revision": "7e5033db5aa722e8b9413cee7763d24af5972f72e7304d154585fbf3895abc6d",
+      "translation": "Eigenverbrauch"
+    },
+    "label-1236b0d4c5879540": {
+      "source_revision": "1236b0d4c587954025f1b83fb781ad902d784a979beade6d5e64c3e3b93bdba5",
+      "translation": "Autarkiegrad"
+    },
+    "label-f8d661dcde94bab0": {
+      "source_revision": "f8d661dcde94bab07651688306fa84074eedbf1ce4adb142023be5cc906231cb",
+      "translation": "Einphasig"
+    },
+    "label-da6e313a302314d3": {
+      "source_revision": "da6e313a302314d3a98c40b921c2e23cca209a83a94cbfbb9dc42ea19b7c912a",
+      "translation": "SoC max"
+    },
+    "label-789803072a601e7f": {
+      "source_revision": "789803072a601e7f3a94e94b6371199a4e8df57cd4d9d90bdf41e1cec4482090",
+      "translation": "SoC min"
+    },
+    "label-88c1ec95b248f2ee": {
+      "source_revision": "88c1ec95b248f2ee461e0fc42ec32351db54d9afcb04effc1c9ac65b8222fa26",
+      "translation": "Solarenergie"
+    },
+    "label-d53c8dca4245f597": {
+      "source_revision": "d53c8dca4245f597954d2ce0a611216a8eb050caf18bcecd3ca2e670f5fb889d",
+      "translation": "Solarleistung"
+    },
+    "label-b870b1b48724de51": {
+      "source_revision": "b870b1b48724de514d08b9c2a633a26d96a5a7397440c783c055a1fd55460120",
+      "translation": "Einspeisemenge"
+    },
+    "label-3cb0aeb653de2680": {
+      "source_revision": "3cb0aeb653de2680db8131cf04e98d4658e2b27923f4b875c612783382973590",
+      "translation": "Verkaufte Energie (Einspeisung)"
+    },
+    "label-3ccd0cc97fb2482a": {
+      "source_revision": "3ccd0cc97fb2482a2ddd591d6754aa933c57b96e6973651f0bbcc1815a450010",
+      "translation": "Spezifischer Ertrag"
+    },
+    "label-982649422d26c0a5": {
+      "source_revision": "982649422d26c0a5d1304d9022207add6a873bbf31f7ec0350b1ec18816f6528",
+      "translation": "Anlagenzustand"
+    },
+    "label-67e57eb21580fe2a": {
+      "source_revision": "67e57eb21580fe2a0fe0797e4a3785598d97aa5bc5fe62c7f3ca531fec9cd385",
+      "translation": "Tarifpreis"
+    },
+    "label-fb30ae8c285e3b5f": {
+      "source_revision": "390568fb2196d88cf23c91bdfbad3aa6e99558ca3abc139258f68b972ce5dc78",
+      "translation": "Tarife"
+    },
+    "label-f89f85382f9c9bd3": {
+      "source_revision": "f89f85382f9c9bd30a092bba46a65e04a9fa43d43d08c90eb42c6a15182c0443",
+      "translation": "Tesla"
+    },
+    "label-441f339807edba89": {
+      "source_revision": "441f339807edba892fa84e84faefa3572b242cc30b0918c82a17d085e9faadc9",
+      "translation": "Das Abrechnungsintervall bestimmt, wie oft Strompreisänderungen verarbeitet werden (z. B. alle 15 oder 60 Minuten)."
+    },
+    "label-98e58dcb63d14000": {
+      "source_revision": "98e58dcb63d1400007e50faa63ea86602fa82b8d0b80ea28897bbc944db1ae52",
+      "translation": "Dreiphasig"
+    },
+    "label-4ceca1d52cede44d": {
+      "source_revision": "4ceca1d52cede44de32f74ad326272e339cece20244a6ff39f131d3331fb5c67",
+      "translation": "Zeitzone"
+    },
+    "label-2b065c7c9ce466e5": {
+      "source_revision": "2b065c7c9ce466e5ebcad757987d5d660ee4c9ea708bc62c43444b53334738ba",
+      "translation": "Heute"
+    },
+    "label-c9b3c38247f744e1": {
+      "source_revision": "c9b3c38247f744e17dd26fda097d6a9ba9332586b6bdaa038bf8f313a863f2b8",
+      "translation": "Gesamt"
+    },
+    "label-848776b0b415c14a": {
+      "source_revision": "848776b0b415c14a2072c54ddd7ad34032d523542db79fb0850f996cdfe22576",
+      "translation": "Tägliche Gesamtenergieverteilung"
+    },
+    "label-b0abc22481d2934e": {
+      "source_revision": "b0abc22481d2934efd15b3fb6ecf515a96efa19457b0aac241c16a2e630834d3",
+      "translation": "Gesamtenergie"
+    },
+    "label-f43cb2d209dae08c": {
+      "source_revision": "f43cb2d209dae08c4cf93b6262489470d137e4b59f0ebef12a6fcf5a5f7bae17",
+      "translation": "Gesamte geladene Energie"
+    },
+    "label-998b76bd45cfb7ae": {
+      "source_revision": "998b76bd45cfb7ae736c85119cce5e3f8ee3521a2cf258082066341d31d20943",
+      "translation": "Gesamter Energieverbrauch"
+    },
+    "label-029df57bf2363750": {
+      "source_revision": "029df57bf23637506fd96eb6b36f9c0e110ea3cebde0dfed5f187babdef2dea9",
+      "translation": "Gesamte Energiekosten"
+    },
+    "label-2f5a1656e24a0d25": {
+      "source_revision": "2f5a1656e24a0d252ced40a1e2169e595b32f3d5126d835c87774ae10389d318",
+      "translation": "Gesamte entladene Energie"
+    },
+    "label-615ab88693ee1f26": {
+      "source_revision": "615ab88693ee1f269960ec65f684d7bca2dd0417bd331d960b17fb2214973685",
+      "translation": "Gesamte Energieverteilung"
+    },
+    "label-4241fc66e655803a": {
+      "source_revision": "4241fc66e655803a15b1a9332f7689e5c6dde489c59bc67eb786a4437047bd4f",
+      "translation": "Gesamter Ladezustand"
+    },
+    "label-ca30f17198210eaf": {
+      "source_revision": "ca30f17198210eafad8c246743e4d21eacaea016fc9d695c4cc260c2b99f667c",
+      "translation": "Gesamt: Energieverteilung"
+    },
+    "label-5527183179d0931c": {
+      "source_revision": "5527183179d0931ca05f8af4e68f979d1d68d0705c2cc8091139d4540675e3f2",
+      "translation": "Gesamt: stündliche Energieverteilung"
+    },
+    "label-a9d88cf9929b27ff": {
+      "source_revision": "a9d88cf9929b27ff915efd598a758b8fbe362fe3034deeba7f47946ac3d83315",
+      "translation": "Vorgestern"
+    },
+    "label-1136994a315a61a0": {
+      "source_revision": "1136994a315a61a0c11e8ea20b0b1cfbf618327bfdb569a05932b41d9ad10758",
+      "translation": "Vor zwei Jahren"
+    },
+    "label-296058d462ad550a": {
+      "source_revision": "296058d462ad550a8e17ca718d078029b8ff0915c8a47558b3093ac617a23f3b",
+      "translation": "URL zum Öffnen der EVCC-Oberfläche."
+    },
+    "label-edc43e3f95f35599": {
+      "source_revision": "edc43e3f95f35599b57ffe7ca49d23dbbb7061a2e781282a2ca1c4224bb25bae",
+      "translation": "URL zum Wechselrichterportal"
+    },
+    "label-78238785d998275c": {
+      "source_revision": "78238785d998275c52bf8fc0599b8f69ae21a43c2ab3f02fd7d9445e5f46cb08",
+      "translation": "Der ungewichtete Mittelwert der täglichen Durchschnittstarife dient als Vergleichswert für Einsparungen durch dynamische Tarife."
+    },
+    "label-873f2c907cc70a76": {
+      "source_revision": "873f2c907cc70a7627669dbeb1f6e44710a5682328fc17ec4b106e39a5140462",
+      "translation": "Werte oberhalb dieser Leistungsgrenze (W) werden als Ausreißer ignoriert, um die Datengenauigkeit sicherzustellen."
+    },
+    "label-a62394ba4acc97cd": {
+      "source_revision": "a62394ba4acc97cd00f78b57e4ff3a1e623525529df2981dea2a3650ba56a77f",
+      "translation": "Fahrzeug"
+    },
+    "label-9113796a52c0df37": {
+      "source_revision": "9113796a52c0df37c55b39646ac339d94342c2028d2382a021f1853515dee340",
+      "translation": "Fahrzeuge"
+    },
+    "label-9ed0fb8fbe4b0a5b": {
+      "source_revision": "9ed0fb8fbe4b0a5bed7b0f19b6c166a6b94db2fa58d85debc1171d7742c13160",
+      "translation": "Gewichteter Durchschnitt"
+    },
+    "label-89f6832560dec0b7": {
+      "source_revision": "89f6832560dec0b7f8721d1fe3ba0b5036a5d1464ce4339bb16c3e1485bfec34",
+      "translation": "Jahr"
+    },
+    "label-566181254b293aa6": {
+      "source_revision": "566181254b293aa66653e43313be9e39c12d44f9ac4fcd3236ef1e9c50a2903f",
+      "translation": "Gestern"
+    },
+    "label-a409cfd80c7cba0e": {
+      "source_revision": "a409cfd80c7cba0ee7fc56eeb4822fa7fcd0a6b4a3e2de946a87374840d2a1e7",
+      "translation": "Weitere Details: Netz"
+    },
+    "label-4b4a11941711b09d": {
+      "source_revision": "4b4a11941711b09d55de38fba1ab13b34458024639d5bec7f9e7906c1fd4603f",
+      "translation": "Weitere Details: PV"
+    }
+  }
+}

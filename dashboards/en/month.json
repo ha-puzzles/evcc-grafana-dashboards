@@ -834,6 +834,10 @@
                             }
                           ]
                         }
+                      },
+                      {
+                        "id": "displayName",
+                        "value": "Green share"
                       }
                     ]
                   }
@@ -1715,7 +1719,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Efficient electricity price"
+                        "value": "Effective electricity price"
                       },
                       {
                         "id": "color",
@@ -1738,7 +1742,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Saved electricity price due to dynamic tariff"
+                        "value": "Price reduction due to dynamic tariff"
                       },
                       {
                         "id": "unit",
@@ -1766,7 +1770,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Potential purchase due to average"
+                        "value": "Estimated purchase cost at the average tariff"
                       }
                     ]
                   },

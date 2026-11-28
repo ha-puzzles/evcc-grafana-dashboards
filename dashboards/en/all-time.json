@@ -6102,7 +6102,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Efficient energy price"
+                        "value": "Effective energy price"
                       },
                       {
                         "id": "color",
@@ -6125,7 +6125,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Saved energy price due to dynamic tariff"
+                        "value": "Price reduction due to dynamic tariff"
                       },
                       {
                         "id": "unit",
@@ -6153,7 +6153,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Potential purchase due to average"
+                        "value": "Estimated purchase cost at the average tariff"
                       }
                     ]
                   },
@@ -7275,6 +7275,29 @@
                     "refId": "selfConsumption",
                     "hidden": false
                   }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "victoriametrics-metrics-datasource",
+                      "version": "v0",
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "avg(last_over_time(greenShareHomeDaily[$__range] offset 1ms))",
+                        "format": "time_series",
+                        "instant": true,
+                        "legendFormat": "greenShare",
+                        "range": false
+                      },
+                      "labels": {
+                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
+                      }
+                    },
+                    "refId": "greenShare",
+                    "hidden": false
+                  }
                 }
               ],
               "transformations": [],
@@ -7297,7 +7320,7 @@
                 "endpointMarker": "point",
                 "minVizHeight": 75,
                 "minVizWidth": 75,
-                "orientation": "auto",
+                "orientation": "horizontal",
                 "reduceOptions": {
                   "calcs": [
                     "lastNotNull"
@@ -7392,6 +7415,39 @@
                         "value": "Self-consumption"
                       }
                     ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "scope": "series",
+                      "options": "greenShare"
+                    },
+                    "properties": [
+                      {
+                        "id": "thresholds",
+                        "value": {
+                          "mode": "absolute",
+                          "steps": [
+                            {
+                              "color": "text",
+                              "value": 0
+                            },
+                            {
+                              "color": "green",
+                              "value": 0.8
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "displayName",
+                        "value": "Green share"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "percentunit"
+                      }
+                    ]
                   }
                 ]
               }
@@ -7426,7 +7482,7 @@
                   "showLineNumbers": false,
                   "showMiniMap": false
                 },
-                "content": "# PV system health\n\nThese values show the average of top N months. In the long term this should help you to see long-term trends, like declining power productions over multiple years. Note that the averaging on top N should flatten out other effects like just variying weather conditions. But these still have an impact here. \n\nSo the values here just may be able to give you an indication of possible appearing problem like aging or failures of panels.",
+                "content": "# PV system health\n\nThese values show the average of the top N months. Over time, they may reveal trends such as declining power production. Averaging the top N months helps reduce the effects of varying weather conditions, although weather still influences the results.\n\nThese values may therefore indicate potential problems, such as panel degradation or failures.",
                 "mode": "markdown"
               },
               "fieldConfig": {

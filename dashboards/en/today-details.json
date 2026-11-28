@@ -1075,7 +1075,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Actual PW power (1h avg)"
+                        "value": "Actual PV power (1h avg)"
                       }
                     ]
                   }
@@ -1089,7 +1089,7 @@
         "kind": "Panel",
         "spec": {
           "id": 19,
-          "title": "Tarif price",
+          "title": "Tariff price",
           "description": "",
           "links": [],
           "data": {
@@ -1150,7 +1150,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -1160,6 +1160,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -1525,7 +1527,7 @@
         "kind": "Panel",
         "spec": {
           "id": 20,
-          "title": "Tarif price",
+          "title": "Tariff price",
           "description": "",
           "links": [],
           "data": {
@@ -1631,7 +1633,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1825,7 +1827,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -1835,6 +1837,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -2055,7 +2059,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -2228,7 +2232,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -2238,6 +2242,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -2433,7 +2439,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -2679,27 +2685,7 @@
                     }
                   }
                 },
-                "overrides": [
-                  {
-                    "matcher": {
-                      "id": "byName",
-                      "options": "Gesamt"
-                    },
-                    "properties": [
-                      {
-                        "id": "custom.lineWidth",
-                        "value": 1
-                      },
-                      {
-                        "id": "color",
-                        "value": {
-                          "fixedColor": "text",
-                          "mode": "fixed"
-                        }
-                      }
-                    ]
-                  }
-                ]
+                "overrides": []
               }
             }
           }
@@ -2962,12 +2948,13 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "piechart",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "displayLabels": [],
                 "legend": {
                   "displayMode": "table",
+                  "overflow": "ellipsis",
                   "placement": "right",
                   "showLegend": true,
                   "sortBy": "Value",
@@ -3341,7 +3328,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -3351,6 +3338,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -3509,12 +3498,13 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "piechart",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "displayLabels": [],
                 "legend": {
                   "displayMode": "table",
+                  "overflow": "ellipsis",
                   "placement": "right",
                   "showLegend": true,
                   "sortBy": "Value",
@@ -3647,7 +3637,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -3657,6 +3647,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -3815,12 +3807,13 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "piechart",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "displayLabels": [],
                 "legend": {
                   "displayMode": "table",
+                  "overflow": "ellipsis",
                   "placement": "right",
                   "showLegend": true,
                   "sortBy": "Value",
@@ -4187,7 +4180,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -4197,6 +4190,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -5215,7 +5210,7 @@
           {
             "kind": "TabsLayoutTab",
             "spec": {
-              "title": "Tarifs",
+              "title": "Tariffs",
               "layout": {
                 "kind": "GridLayout",
                 "spec": {
@@ -5629,7 +5624,7 @@
             "text": "",
             "value": ""
           },
-          "label": "Ladepunkt",
+          "label": "Loadpoint",
           "hide": "hideVariable",
           "refresh": "onDashboardLoad",
           "skipUrlSync": false,

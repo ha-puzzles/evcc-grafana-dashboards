@@ -1630,30 +1630,6 @@
                   {
                     "matcher": {
                       "id": "byName",
-                      "scope": "series",
-                      "options": "weightedAverage"
-                    },
-                    "properties": [
-                      {
-                        "id": "displayName",
-                        "value": "Effektiver Strompreis"
-                      },
-                      {
-                        "id": "color",
-                        "value": {
-                          "fixedColor": "blue",
-                          "mode": "fixed"
-                        }
-                      },
-                      {
-                        "id": "displayName",
-                        "value": "Efficient price"
-                      }
-                    ]
-                  },
-                  {
-                    "matcher": {
-                      "id": "byName",
                       "options": "weightedAveragePrice"
                     },
                     "properties": [
@@ -1664,6 +1640,13 @@
                       {
                         "id": "unit",
                         "value": "suffix: ct/kWh"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "blue",
+                          "mode": "fixed"
+                        }
                       }
                     ]
                   }
@@ -1874,7 +1857,7 @@
         "spec": {
           "id": 59,
           "title": "Vehicles",
-          "description": "Verbrauch braucht erst einige Monate bis er aussagekräftig ist.  Fremdladungen werden ignoriert und verfälschen das Ergebnis.",
+          "description": "Consumption figures only become meaningful after several months. Charging outside the monitored system is not recorded, which distorts the results.",
           "links": [],
           "data": {
             "kind": "QueryGroup",
@@ -3255,7 +3238,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Efficient energy price"
+                        "value": "Effective energy price"
                       },
                       {
                         "id": "color",
@@ -3278,7 +3261,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Saved energy price due to dynamic tariff"
+                        "value": "Price reduction due to dynamic tariff"
                       },
                       {
                         "id": "unit",
@@ -3306,7 +3289,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Potential purchase due to average"
+                        "value": "Estimated purchase cost at the average tariff"
                       }
                     ]
                   },
@@ -4914,6 +4897,10 @@
                             }
                           ]
                         }
+                      },
+                      {
+                        "id": "displayName",
+                        "value": "Green share"
                       }
                     ]
                   }
