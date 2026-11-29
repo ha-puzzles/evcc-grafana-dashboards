@@ -29,7 +29,9 @@ class DashboardExportTests(unittest.TestCase):
         return json.loads(result.stdout)
 
     def test_repository_dashboards(self):
-        for path in (ROOT / "dashboards/src/en").glob("*.json"):
+        paths = list((ROOT / "dashboards/en").glob("*.json"))
+        self.assertTrue(paths, "No repository dashboards found")
+        for path in paths:
             with self.subTest(path=path.name):
                 source = json.loads(path.read_text())
                 exported = self.transform(source)
@@ -43,9 +45,12 @@ class DashboardExportTests(unittest.TestCase):
                           for o in objects(exported["spec"])
                           if "grafana.app/export-label" in o.get("labels", {})]
                 self.assertTrue(labels)
-                self.assertEqual(len(labels), len(references))
+                existing_labels = [o["labels"]["grafana.app/export-label"]
+                                   for o in objects(source["spec"])
+                                   if "grafana.app/export-label" in o.get("labels", {})]
+                self.assertEqual(len(labels), len(references) + len(existing_labels))
                 self.assertEqual(len(set(labels)), len({(o["group"], o["datasource"]["name"])
-                                                      for o in references}))
+                                                      for o in references} | set(existing_labels)))
                 for o in objects(exported["spec"]):
                     if "grafana.app/export-label" in o.get("labels", {}):
                         self.assertNotIn("datasource", o)
@@ -80,6 +85,32 @@ class DashboardExportTests(unittest.TestCase):
             self.assertIn("Failed: 2", result.stdout)
             self.assertEqual((folder / "one.json").read_text(), "original")
             self.assertFalse(list(folder.glob("*.json.*")))
+
+    def test_dev_config_and_cli_override(self):
+        import os
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            config = folder / "custom.env"
+            config.write_text('DEV_GRAFANA_URL="http://dev.invalid"\n'
+                              'DEV_GRAFANA_USER="dev-user"\n'
+                              'DEV_GRAFANA_PASSWORD="example-password"\n'
+                              'DEV_GRAFANA_NAMESPACE="dev-namespace"\n'
+                              'TEST_GRAFANA_URL="http://test.invalid"\n')
+            env = {key: value for key, value in os.environ.items()
+                   if not key.startswith(("DEV_GRAFANA_", "TEST_GRAFANA_")) and key != "ENV_FILE"}
+            result = subprocess.run(
+                ["bash", str(EXPORTER / "export-dashboards.sh"), "--env", str(config), "--help"],
+                env=env, capture_output=True, text=True, check=True)
+            self.assertIn("http://dev.invalid", result.stdout)
+            self.assertIn("dev-user", result.stdout)
+            self.assertIn("dev-namespace", result.stdout)
+            self.assertNotIn("http://test.invalid", result.stdout)
+            self.assertNotIn("example-password", result.stdout)
+            result = subprocess.run(
+                ["bash", str(EXPORTER / "export-dashboards.sh"), "--env", str(config),
+                 "--url", "http://override.invalid", "--help"],
+                env=env, capture_output=True, text=True, check=True)
+            self.assertIn("http://override.invalid", result.stdout)
 
 
 if __name__ == "__main__":

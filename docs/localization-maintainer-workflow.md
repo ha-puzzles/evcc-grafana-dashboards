@@ -1,71 +1,28 @@
-# Localization Maintainer Workflow
+# Localization maintainer workflow
 
-This repository uses the maintainer-managed VictoriaMetrics dashboards under `dashboards/src/` as the source for localization work.
+English sources live in `dashboards/en/`. Generated German, French and Spanish dashboards live in `dashboards/de/`, `dashboards/fr/` and `dashboards/es/`. Edit English sources or translation catalogues, never generated dashboards.
 
-For translation-only contributor setup, see `docs/translation-contributor-setup.md`.
+Use the project `localize-dashboards` skill to coordinate extraction, English review, AI translation, generation and tests. It stops for explicit confirmation when the English review finds errors. English dashboard edits are never automatic.
 
-## Repository scope
+## Commands
 
-- source of truth: `dashboards/src/en`
-- generated translations: `dashboards/translations/<language>`
-- mapping files: `dashboards/localization/en_to_<language>.json`
-- missing-coverage reports: `dashboards/localization/missing-en_to_<language>.exact.json`
-- actual target-language wording must be written by a human or AI in `dashboards/localization/en_to_<language>.json`; the scripts do not translate text automatically
-
-## Standard workflow
-
-1. Update source dashboards only in `dashboards/src/en`.
-
-   Source-only corrections may be committed without regenerating `dashboards/translations/`. Run the full workflow only when generated outputs or mapping files should be refreshed.
-2. Rebuild mapping files against the current source set:
+Run from the repository root (scripts also resolve the repository independently of the working directory):
 
 ```bash
-node scripts/localization/prune-mappings-to-source.mjs --family=vm
-node scripts/localization/prune-mappings-to-source.mjs --family=vm --write
+python3 internal/l10n/l10n-extract-strings.py
+# Review English; obtain confirmation if errors were found; translate pending catalogue entries.
+python3 internal/l10n/l10n-translate-dashboards.py
+python3 -m unittest discover -s internal/l10n -p 'test_*.py'
+python3 internal/l10n/l10n-translate-dashboards.py --check
+git diff --check
 ```
 
-The first command is a dry-run. With `--write`, this keeps the mapping files trimmed to the strings that still exist in `src/en` and removes verbose source-tracking metadata from the mapping files so they stay readable.
+Catalogues live in `internal/l10n/labels/{en,de,fr,es}.json`. English entries have `source`, `revision` and `occurrences` (filename, JSON pointer and semantic identity). Target `messages` use the same IDs with `source_revision` and `translation`. Missing or stale translations remain pending until a valid translation for the current source revision exists. Unchanged translations are preserved. Removed target entries are ignored and may remain for history. Identical source strings share a translation.
 
-3. Update mappings.
+Extraction reports new, changed and removed labels and pending IDs per language as JSON. Confidently matched edits keep IDs; ambiguous edits become removed/new. Protected loadpoint names in `internal/l10n/exclusions.json` (Stellplatz and Garage, including their Ø variants) are preserved. These names are installation-specific and must be customized by users for their own loadpoints.
 
-Manual path:
-- review `missing-en_to_<language>.exact.json`
-- use `exactSources` in that file to see which source dashboard file names each source string comes from
-- copy only the intended entries into `en_to_<language>.json`
-- fill the target-language value in `exact`
-- the final text must be translated manually by a human or with AI assistance before regeneration
+Generation validates all requested languages before writing. Placeholders must remain identical. Only explicitly recognized display-text locations and dependent table-sort references are translated. Queries, aliases, matchers and data sources stay unchanged. Plugin-specific fields require explicit rules and regression tests; this is not a universal Grafana plugin translator.
 
-Bulk-accept path:
+Generated UIDs receive `-de`, `-fr` or `-es`; links to known English dashboard UIDs under local `/d/` and `/d-solo/` paths follow the same language. URL parameters and fragments stay intact, except that `dtab` is updated to the exact translated tab title (including legacy `tarifs` links). Dashboard tags and tag-based dropdown filters receive matching language suffixes so menus stay within their language. External links and links to dashboards outside this source set stay unchanged. English and translated dashboards can coexist.
 
-```bash
-node scripts/localization/adopt-missing-into-mappings.mjs --family=vm --target=all
-node scripts/localization/adopt-missing-into-mappings.mjs --family=vm --target=all --write
-```
-
-The first command is a dry-run. With `--write`, this bulk step only marks current source strings as accepted by copying them into `exact` with the same value. It is useful when you intentionally want full audit coverage first and translation quality refinement later. A human or AI still has to replace those placeholder values with real target-language translations.
-
-4. Generate translated dashboards:
-
-```bash
-node scripts/localization/generate-localized-dashboards.mjs --family=vm
-```
-
-5. Apply the safe display-only pass:
-
-```bash
-node scripts/localization/apply-safe-display-translations.mjs --family=vm
-```
-
-6. Audit remaining untranslated strings:
-
-```bash
-node scripts/localization/audit-localization.mjs --family=vm
-```
-
-The audit report includes `exactSources` so you can see which `src/en` dashboard file names still need manual translation work. The audit only finds untranslated places; it does not translate them.
-
-## Safety rule
-
-Translate only user-visible text. Do not translate strings that are part of internal wiring such as `refId`, regexes, formulas, matcher options, or aliases that are reused programmatically.
-
-The safe-display script already skips risky alias changes and should always run only on generated target-language dashboards under `dashboards/translations/`, never on `dashboards/src/en`.
+Use `--languages de` to generate/check one language. `--check` verifies catalogues and compares existing outputs with the expected complete result without writing. Automated tests do not replace visual inspection or linguistic review. No live import is performed by this workflow.

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Update aggregations"
+  short_description: "Deploy and run configured Python VM aggregations"

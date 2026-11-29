@@ -1,0 +1,4 @@
+interface:
+  display_name: "Export dashboards"
+  short_description: "Export Grafana dashboards and list changes"
+  default_prompt: "Use $export-dashboards to download my current Grafana dashboards and list the dashboard files changed by the export."

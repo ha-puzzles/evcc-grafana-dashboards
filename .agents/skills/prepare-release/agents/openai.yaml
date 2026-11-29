@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare release"
+  short_description: "Check release readiness and save a GitHub draft"
+  default_prompt: "Use $prepare-release to check this repository and prepare a new draft GitHub release."

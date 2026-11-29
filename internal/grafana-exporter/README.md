@@ -25,37 +25,38 @@ A Bash script to export the EVCC dashboards using the Grafana V2 API. Exported d
    ```
 3. Copy the example configuration file:
    ```bash
-   cp .env.example .env
+   cp ../.env.example ../.env
    ```
-4. Edit `.env` with your Grafana server details
+4. Edit `internal/.env` with your development Grafana server details
 
 ## Configuration
 
 ### Using `.env` file (recommended)
 
-Create a `.env` file in the same directory as the script:
+Use the shared `internal/.env` file (one directory above this script). Development connection variables use `DEV_GRAFANA_*`; local test variables use `TEST_GRAFANA_*`:
 
 ```bash
 # Grafana server URL
-GRAFANA_URL="http://localhost:3000"
+DEV_GRAFANA_URL="http://localhost:3000"
 
 # Grafana authentication
-GRAFANA_USER="admin"
-GRAFANA_PASSWORD="your-password"
+DEV_GRAFANA_USER="admin"
+DEV_GRAFANA_PASSWORD="your-password"
 
 # Grafana namespace (for V2 API)
-GRAFANA_NAMESPACE="default"
+DEV_GRAFANA_NAMESPACE="default"
 
-# Output directory for exported dashboards
-OUTPUT_DIR="./exported-dashboards"
+# Output defaults to the repository dashboards/en/ directory.
+# Optional override (relative paths use the current working directory):
+# OUTPUT_DIR="/path/to/dashboards/en"
 ```
 
 ### Using environment variables
 
 ```bash
-export GRAFANA_URL="http://grafana.example.com:3000"
-export GRAFANA_USER="admin"
-export GRAFANA_PASSWORD="secret"
+export DEV_GRAFANA_URL="http://grafana.example.com:3000"
+export DEV_GRAFANA_USER="admin"
+export DEV_GRAFANA_PASSWORD="secret"
 ./export-dashboards.sh
 ```
 
@@ -82,8 +83,8 @@ Options:
     -U, --user USER        Grafana username (default: admin)
     -p, --password PASS    Grafana password
     -n, --namespace NS     Grafana namespace (default: default)
-    -o, --output DIR       Output directory (default: ./exported-dashboards)
-    -e, --env FILE         Path to .env file (default: ./.env)
+    -o, --output DIR       Output directory (default: repository dashboards/en/ directory)
+    -e, --env FILE         Path to .env file (default: internal/.env in the repository)
     -h, --help             Show help message
 ```
 
@@ -96,7 +97,7 @@ Export dashboards using defaults from `.env`:
 
 Export to a specific directory:
 ```bash
-./export-dashboards.sh --output /path/to/dashboards
+./export-dashboards.sh --output /path/to/dashboards/en
 ```
 
 Use a different configuration file:
@@ -110,11 +111,11 @@ The script exports the following dashboards by default:
 
 | UID       | Filename            | Description        |
 |-----------|---------------------|--------------------|
-| ad5ks8d   | today-mobile.json   | Mobile view        |
-| adddvtj   | today-details.json  | Detailed view      |
-| adsmz7v   | today.json          | Today overview     |
-| adz6thx   | month.json          | Monthly overview   |
-| adrf8bj   | year.json           | Yearly overview    |
+| evcc-today-mobile   | today-mobile.json   | Mobile view        |
+| evcc-details   | today-details.json  | Detailed view      |
+| evcc-today   | today.json          | Today overview     |
+| evcc-month   | month.json          | Monthly overview   |
+| evcc-year   | year.json           | Yearly overview    |
 | evcc-all-time-vm | all-time.json | All-time overview |
 
 Define the `DASHBOARDS` associative array in your `.env` file:
@@ -125,6 +126,8 @@ declare -A DASHBOARDS=(
     ["another-uid"]="another-filename.json"
 )
 ```
+
+By default, exports are written to `dashboards/en/` at the repository root, regardless of the current working directory. `OUTPUT_DIR` or `--output` can override this destination.
 
 ## Output Format
 

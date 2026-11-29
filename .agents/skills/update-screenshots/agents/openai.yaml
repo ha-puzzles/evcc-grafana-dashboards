@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update screenshots"
+  short_description: "Capture all dashboard languages from local test Grafana."
+  default_prompt: "Use $update-screenshots to refresh local test Grafana, capture EVCC dashboards in all available languages, and regenerate dashboards/dashboards.md and dashboards/dashboards_<lang>.md."
