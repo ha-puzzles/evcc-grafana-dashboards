@@ -25,26 +25,26 @@ A Bash script to export the EVCC dashboards using the Grafana V2 API. Exported d
    ```
 3. Copy the example configuration file:
    ```bash
-   cp .env.example .env
+   cp ../.env.example ../.env
    ```
-4. Edit `.env` with your Grafana server details
+4. Edit `internal/.env` with your development Grafana server details
 
 ## Configuration
 
 ### Using `.env` file (recommended)
 
-Create a `.env` file in the same directory as the script:
+Use the shared `internal/.env` file (one directory above this script). Development connection variables use `DEV_GRAFANA_*`; local test variables use `TEST_GRAFANA_*`:
 
 ```bash
 # Grafana server URL
-GRAFANA_URL="http://localhost:3000"
+DEV_GRAFANA_URL="http://localhost:3000"
 
 # Grafana authentication
-GRAFANA_USER="admin"
-GRAFANA_PASSWORD="your-password"
+DEV_GRAFANA_USER="admin"
+DEV_GRAFANA_PASSWORD="your-password"
 
 # Grafana namespace (for V2 API)
-GRAFANA_NAMESPACE="default"
+DEV_GRAFANA_NAMESPACE="default"
 
 # Output defaults to the repository dashboards/en/ directory.
 # Optional override (relative paths use the current working directory):
@@ -54,9 +54,9 @@ GRAFANA_NAMESPACE="default"
 ### Using environment variables
 
 ```bash
-export GRAFANA_URL="http://grafana.example.com:3000"
-export GRAFANA_USER="admin"
-export GRAFANA_PASSWORD="secret"
+export DEV_GRAFANA_URL="http://grafana.example.com:3000"
+export DEV_GRAFANA_USER="admin"
+export DEV_GRAFANA_PASSWORD="secret"
 ./export-dashboards.sh
 ```
 
@@ -84,7 +84,7 @@ Options:
     -p, --password PASS    Grafana password
     -n, --namespace NS     Grafana namespace (default: default)
     -o, --output DIR       Output directory (default: repository dashboards/en/ directory)
-    -e, --env FILE         Path to .env file (default: ./.env)
+    -e, --env FILE         Path to .env file (default: internal/.env in the repository)
     -h, --help             Show help message
 ```
 

@@ -86,6 +86,32 @@ class DashboardExportTests(unittest.TestCase):
             self.assertEqual((folder / "one.json").read_text(), "original")
             self.assertFalse(list(folder.glob("*.json.*")))
 
+    def test_dev_config_and_cli_override(self):
+        import os
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            config = folder / "custom.env"
+            config.write_text('DEV_GRAFANA_URL="http://dev.invalid"\n'
+                              'DEV_GRAFANA_USER="dev-user"\n'
+                              'DEV_GRAFANA_PASSWORD="example-password"\n'
+                              'DEV_GRAFANA_NAMESPACE="dev-namespace"\n'
+                              'TEST_GRAFANA_URL="http://test.invalid"\n')
+            env = {key: value for key, value in os.environ.items()
+                   if not key.startswith(("DEV_GRAFANA_", "TEST_GRAFANA_")) and key != "ENV_FILE"}
+            result = subprocess.run(
+                ["bash", str(EXPORTER / "export-dashboards.sh"), "--env", str(config), "--help"],
+                env=env, capture_output=True, text=True, check=True)
+            self.assertIn("http://dev.invalid", result.stdout)
+            self.assertIn("dev-user", result.stdout)
+            self.assertIn("dev-namespace", result.stdout)
+            self.assertNotIn("http://test.invalid", result.stdout)
+            self.assertNotIn("example-password", result.stdout)
+            result = subprocess.run(
+                ["bash", str(EXPORTER / "export-dashboards.sh"), "--env", str(config),
+                 "--url", "http://override.invalid", "--help"],
+                env=env, capture_output=True, text=True, check=True)
+            self.assertIn("http://override.invalid", result.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()

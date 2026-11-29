@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update screenshots"
+  short_description: "Update the screenshots of all EVCC dashboards."
+  default_prompt: "Use $update-screenshots to update all EVCC dashboard screenshots and regenerate dashboards.md."

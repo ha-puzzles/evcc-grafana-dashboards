@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update dashboards"
+  short_description: "Grafana-Dashboards exportieren und Änderungen auflisten"
+  default_prompt: "Verwende $update-dashboards, um meine aktuellen Grafana-Dashboards herunterzuladen und die dadurch geänderten Dashboard-Dateien aufzulisten."
