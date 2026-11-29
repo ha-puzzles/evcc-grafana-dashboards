@@ -17,11 +17,12 @@ The following information comes from the user's chat on November 1, 2026. Verify
 - Grafana with the current development snapshot runs on the Raspberry Pi `home.fritz.box`.
 - According to the user, the Raspberry Pi is accessible via SSH. The username and credentials are not specified here.
 - Grafana was set up there under `docker/grafana` using Docker Compose. The absolute path still needs verification.
-- Dashboard URL: http://home:3000/dmi/d/adsmz7v/evcc3a-today?orgId=1&from=now%2Fd&to=now%2Fd&timezone=browser&refresh=30s
+- Dashboard URL: http://home:3000/dmi/d/evcc-today/evcc3a-today?orgId=1&from=now%2Fd&to=now%2Fd&timezone=browser&refresh=30s
 
 
 ## Language and display names
 
+- The project language is US English.
 - As part of the migration to VictoriaMetrics, the dashboard language is being changed to English.
 - User-facing display names must not come directly from queries.
 - Queries provide only a stable ID used to associate the corresponding override.

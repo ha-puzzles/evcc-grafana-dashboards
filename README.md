@@ -11,7 +11,7 @@ A collection of EVCC dashboards for Grafana with Victoria Metrics as database:
 - Monthly and yearly statistics
 - Comprehensive all-time statistics, including financial calculations for PV system amortization and rough estimates of savings from electric vehicles
 
-See the [screenshots of all dashboards](./dashboards.md) for more details.
+See the [screenshots of all dashboards](./dashboards/dashboards.md) for more details.
 
 Please carefully review the next section, which lists the prerequisites, before you begin.
 

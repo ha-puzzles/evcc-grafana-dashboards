@@ -35,11 +35,11 @@ CURL_OPTS="${CURL_OPTS:--s --fail --show-error}"
 
 # DASHBOARDS should be defined in .env as:
 #   declare -A DASHBOARDS=(
-#       ["ad5ks8d"]="today-mobile.json"
-#       ["adddvtj"]="today-details.json"
-#       ["adsmz7v"]="today.json"
-#       ["adz6thx"]="month.json"
-#       ["adrf8bj"]="year.json"
+#       ["evcc-today-mobile"]="today-mobile.json"
+#       ["evcc-details"]="today-details.json"
+#       ["evcc-today"]="today.json"
+#       ["evcc-month"]="month.json"
+#       ["evcc-year"]="year.json"
 #       ["evcc-all-time-vm"]="all-time.json"
 #   )
 

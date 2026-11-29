@@ -2171,7 +2171,7 @@
         "spec": {
           "id": 2,
           "title": "PV payback",
-          "description": "Linear annualisation from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
+          "description": "Linear annualization from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
           "links": [],
           "data": {
             "kind": "QueryGroup",
@@ -2598,7 +2598,7 @@
                     "properties": [
                       {
                         "id": "displayName",
-                        "value": "Annualised capital returned"
+                        "value": "Annualized capital returned"
                       }
                     ]
                   },
@@ -7771,7 +7771,7 @@
         "spec": {
           "id": 6,
           "title": "Battery payback",
-          "description": "Linear annualisation from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
+          "description": "Linear annualization from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
           "links": [],
           "data": {
             "kind": "QueryGroup",
@@ -8125,7 +8125,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Annualised full cycles"
+                        "value": "Annualized full cycles"
                       }
                     ]
                   },
@@ -8168,7 +8168,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Annualised battery savings"
+                        "value": "Annualized battery savings"
                       }
                     ]
                   },

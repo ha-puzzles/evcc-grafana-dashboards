@@ -111,11 +111,11 @@ The script exports the following dashboards by default:
 
 | UID       | Filename            | Description        |
 |-----------|---------------------|--------------------|
-| ad5ks8d   | today-mobile.json   | Mobile view        |
-| adddvtj   | today-details.json  | Detailed view      |
-| adsmz7v   | today.json          | Today overview     |
-| adz6thx   | month.json          | Monthly overview   |
-| adrf8bj   | year.json           | Yearly overview    |
+| evcc-today-mobile   | today-mobile.json   | Mobile view        |
+| evcc-details   | today-details.json  | Detailed view      |
+| evcc-today   | today.json          | Today overview     |
+| evcc-month   | month.json          | Monthly overview   |
+| evcc-year   | year.json           | Yearly overview    |
 | evcc-all-time-vm | all-time.json | All-time overview |
 
 Define the `DASHBOARDS` associative array in your `.env` file:

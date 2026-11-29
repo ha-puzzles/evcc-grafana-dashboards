@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "adsmz7v-fr"
+    "name": "evcc-today-fr"
   },
   "spec": {
     "annotations": [
@@ -27,7 +27,10 @@
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
           "name": "Annotations & Alerts",
-          "builtIn": true
+          "builtIn": true,
+          "legacyOptions": {
+            "type": "dashboard"
+          }
         }
       }
     ],
@@ -1230,7 +1233,7 @@
                   "links": [
                     {
                       "title": "Plus de détails...",
-                      "url": "/d/adddvtj-fr?$__url_time_range&dtab=Tarifs"
+                      "url": "/d/evcc-details-fr?$__url_time_range&dtab=Tarifs"
                     }
                   ]
                 },
@@ -1515,7 +1518,7 @@
                           {
                             "targetBlank": true,
                             "title": "Plus de détails : PV",
-                            "url": "/d/adddvtj-fr?$__url_time_range&dtab=PV"
+                            "url": "/d/evcc-details-fr?$__url_time_range&dtab=PV"
                           }
                         ]
                       },
@@ -1592,7 +1595,7 @@
                         "value": [
                           {
                             "title": "Plus de détails : réseau",
-                            "url": "/d/adddvtj-fr?$__url_time_range&dtab=R%C3%A9seau"
+                            "url": "/d/evcc-details-fr?$__url_time_range&dtab=R%C3%A9seau"
                           }
                         ]
                       },
@@ -1677,7 +1680,7 @@
                         "value": [
                           {
                             "title": "Plus de détails : consommation du logement",
-                            "url": "/d/adddvtj-fr?$__url_time_range&dtab=Consommation"
+                            "url": "/d/evcc-details-fr?$__url_time_range&dtab=Consommation"
                           }
                         ]
                       },
@@ -2805,7 +2808,7 @@
                   "links": [
                     {
                       "title": "Plus de détails : consommation du logement",
-                      "url": "/d/adddvtj-fr?$__url_time_range&dtab=Consommation"
+                      "url": "/d/evcc-details-fr?$__url_time_range&dtab=Consommation"
                     }
                   ],
                   "custom": {
@@ -3193,7 +3196,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v-fr?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
+        "url": "/d/evcc-today-fr?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3205,7 +3208,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v-fr?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
+        "url": "/d/evcc-today-fr?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3217,7 +3220,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v-fr?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
+        "url": "/d/evcc-today-fr?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

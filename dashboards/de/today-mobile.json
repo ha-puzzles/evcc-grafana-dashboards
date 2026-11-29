@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "ad5ks8d-de"
+    "name": "evcc-today-mobile-de"
   },
   "spec": {
     "annotations": [
@@ -27,7 +27,10 @@
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
           "name": "Annotations & Alerts",
-          "builtIn": true
+          "builtIn": true,
+          "legacyOptions": {
+            "type": "dashboard"
+          }
         }
       }
     ],
@@ -1231,7 +1234,7 @@
                   "links": [
                     {
                       "title": "Weitere Details...",
-                      "url": "/d/adddvtj-de?$__url_time_range&dtab=Tarife"
+                      "url": "/d/evcc-details-de?$__url_time_range&dtab=Tarife"
                     }
                   ]
                 },
@@ -1516,7 +1519,7 @@
                           {
                             "targetBlank": true,
                             "title": "Weitere Details: PV",
-                            "url": "/d/adddvtj-de?$__url_time_range&dtab=PV"
+                            "url": "/d/evcc-details-de?$__url_time_range&dtab=PV"
                           }
                         ]
                       },
@@ -1593,7 +1596,7 @@
                         "value": [
                           {
                             "title": "Weitere Details: Netz",
-                            "url": "/d/adddvtj-de?$__url_time_range&dtab=Netz"
+                            "url": "/d/evcc-details-de?$__url_time_range&dtab=Netz"
                           }
                         ]
                       },
@@ -1678,7 +1681,7 @@
                         "value": [
                           {
                             "title": "Weitere Details: Hausverbrauch",
-                            "url": "/d/adddvtj-de?$__url_time_range&dtab=Verbrauch"
+                            "url": "/d/evcc-details-de?$__url_time_range&dtab=Verbrauch"
                           }
                         ]
                       },
@@ -2999,7 +3002,7 @@
                   "links": [
                     {
                       "title": "Weitere Details: Hausverbrauch",
-                      "url": "/d/adddvtj-de?$__url_time_range&dtab=Verbrauch"
+                      "url": "/d/evcc-details-de?$__url_time_range&dtab=Verbrauch"
                     }
                   ],
                   "custom": {
@@ -3195,7 +3198,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-de?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
+        "url": "/d/evcc-today-mobile-de?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3207,7 +3210,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-de?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
+        "url": "/d/evcc-today-mobile-de?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3219,7 +3222,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-de?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
+        "url": "/d/evcc-today-mobile-de?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "ad5ks8d-es"
+    "name": "evcc-today-mobile-es"
   },
   "spec": {
     "annotations": [
@@ -27,7 +27,10 @@
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
           "name": "Annotations & Alerts",
-          "builtIn": true
+          "builtIn": true,
+          "legacyOptions": {
+            "type": "dashboard"
+          }
         }
       }
     ],
@@ -1231,7 +1234,7 @@
                   "links": [
                     {
                       "title": "Más detalles...",
-                      "url": "/d/adddvtj-es?$__url_time_range&dtab=Tarifas"
+                      "url": "/d/evcc-details-es?$__url_time_range&dtab=Tarifas"
                     }
                   ]
                 },
@@ -1516,7 +1519,7 @@
                           {
                             "targetBlank": true,
                             "title": "Más detalles: FV",
-                            "url": "/d/adddvtj-es?$__url_time_range&dtab=FV"
+                            "url": "/d/evcc-details-es?$__url_time_range&dtab=FV"
                           }
                         ]
                       },
@@ -1593,7 +1596,7 @@
                         "value": [
                           {
                             "title": "Más detalles: red",
-                            "url": "/d/adddvtj-es?$__url_time_range&dtab=Red"
+                            "url": "/d/evcc-details-es?$__url_time_range&dtab=Red"
                           }
                         ]
                       },
@@ -1678,7 +1681,7 @@
                         "value": [
                           {
                             "title": "Más detalles: consumo del hogar",
-                            "url": "/d/adddvtj-es?$__url_time_range&dtab=Consumo"
+                            "url": "/d/evcc-details-es?$__url_time_range&dtab=Consumo"
                           }
                         ]
                       },
@@ -2999,7 +3002,7 @@
                   "links": [
                     {
                       "title": "Más detalles: consumo del hogar",
-                      "url": "/d/adddvtj-es?$__url_time_range&dtab=Consumo"
+                      "url": "/d/evcc-details-es?$__url_time_range&dtab=Consumo"
                     }
                   ],
                   "custom": {
@@ -3195,7 +3198,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-es?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
+        "url": "/d/evcc-today-mobile-es?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3207,7 +3210,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-es?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
+        "url": "/d/evcc-today-mobile-es?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3219,7 +3222,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/ad5ks8d-es?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
+        "url": "/d/evcc-today-mobile-es?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

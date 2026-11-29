@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "adrf8bj-fr"
+    "name": "evcc-year-fr"
   },
   "spec": {
     "annotations": [
@@ -5053,7 +5053,7 @@
                   "links": [
                     {
                       "title": "PV aujourd’hui",
-                      "url": "/d/adsmz7v-fr/?orgId=1&time=${__value.time}&time.window=86400000"
+                      "url": "/d/evcc-today-fr/?orgId=1&time=${__value.time}&time.window=86400000"
                     }
                   ],
                   "custom": {
@@ -5935,7 +5935,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adrf8bj-fr?orgId=1&from=now%2Fy&to=now%2Fy",
+        "url": "/d/evcc-year-fr?orgId=1&from=now%2Fy&to=now%2Fy",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -5947,7 +5947,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adrf8bj-fr?orgId=1&from=now-1y%2Fy&to=now-1y%2Fy",
+        "url": "/d/evcc-year-fr?orgId=1&from=now-1y%2Fy&to=now-1y%2Fy",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -5959,7 +5959,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adrf8bj-fr?orgId=1&from=now-2y%2Fy&to=now-2y%2Fy",
+        "url": "/d/evcc-year-fr?orgId=1&from=now-2y%2Fy&to=now-2y%2Fy",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

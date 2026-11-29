@@ -1,25 +1,25 @@
 # Browser capture runbook
 
-These lessons come from the completed screenshot runs on 15 November 2026. The live listing remains authoritative; counts and titles below are orientation, not a fixed capture list.
+These lessons come from the completed screenshot runs on 15 November 2026. The verified local test-system refresh inventory and live language-folder listings remain authoritative; historical counts and English titles below are orientation, not a fixed capture list. Run update-test-system successfully before browser capture; use only TEST_GRAFANA_* from internal/.env, never the dev instance.
 
 ## Known layout
 
 | Dashboard | UID | Observed tabs in display order |
 | --- | --- | --- |
 | EVCC: All-time | evcc-all-time-vm | Energy, Finances, System health |
-| EVCC: Month | adz6thx | PV, Home, Costs, Battery |
-| EVCC: Today | adsmz7v | none |
-| EVCC: Today - Details | adddvtj | PV, Consumption, Tarifs, Grid, Loadpoints |
-| EVCC: Today - Mobile | ad5ks8d | none |
-| EVCC: Year | adrf8bj | PV, Home, Battery, Vehicles |
+| EVCC: Month | evcc-month | PV, Home, Costs, Battery |
+| EVCC: Today | evcc-today | none |
+| EVCC: Today - Details | evcc-details | PV, Consumption, Tarifs, Grid, Loadpoints |
+| EVCC: Today - Mobile | evcc-today-mobile | none |
+| EVCC: Year | evcc-year | PV, Home, Battery, Vehicles |
 
-This yielded six dashboards and 18 screenshots. Preserve the actual spelling `Tarifs` in labels. Use readable title-based filenames: `<dashboard-title-slug>-<tab-slug>.png`, or `<dashboard-title-slug>.png` without tabs. For example, `evcc-all-time-energy.png`, `evcc-month-pv.png`, `evcc-today.png`, and `evcc-today-details-consumption.png`. Lowercase the actual title, replace spaces/punctuation with hyphens, collapse repeated hyphens, and trim edge hyphens. Do not use dashboard UIDs in screenshot filenames. The first run used UID-based filenames; these are obsolete and should not be reused. Keep UID only as an internal manifest identity. Resolve any slug collision with readable distinguishing title/tab words; report ambiguity if titles provide no distinction.
+The historical English run yielded six dashboards and 18 screenshots. Discover the current set independently for each language. Use actual localized titles and tabs, including their spelling; do not impose the historical English `Tarifs` label on translations. Save English images in `img/screenshots/` and non-English images in `img/screenshots/<lang>/`. Use readable title-based filenames: `<dashboard-title-slug>-<tab-slug>.png`, or `<dashboard-title-slug>.png` without tabs. For example, `evcc-all-time-energy.png`, `evcc-month-pv.png`, `evcc-today.png`, and `evcc-today-details-consumption.png`. Lowercase the actual title, replace spaces/punctuation with hyphens, collapse repeated hyphens, and trim edge hyphens. Do not use dashboard UIDs in screenshot filenames. The first run used UID-based filenames; these are obsolete and should not be reused. Keep UID only as an internal manifest identity. Resolve any slug collision with readable distinguishing title/tab words; report ambiguity if titles provide no distinction.
 
 ## Efficient browser setup
 
 Use `mcp__cua_repl` for browser interaction. Follow its first-call initialization rule and read the returned documentation. No Grafana MCP tool discovered in the first run provided browser screenshots. Do not spend time searching for local Playwright installations or installing another browser when CUA is available.
 
-1. Read the base URL and credentials from the clone's `internal/.env` as described in the skill. Create **one** IAB tab at the folder URL resolved against that base URL. Reuse it for the entire capture run. Navigate using URLs read from the live folder listing, not guessed slugs.
+1. Read the base URL and credentials from the clone's `internal/.env` as described in the skill. Create **one** IAB tab at the verified local `evcc/<lang>` folder URL resolved against that base URL; reuse it across language folders. Reuse it for the entire capture run. Navigate using URLs read from the live folder listing, not guessed slugs.
 2. Obtain the browser's `viewport` capability and read its documentation. Set `{width:1600,height:1200}`. Process all desktop dashboards first, then Mobile at `{width:730,height:1200}`.
 3. After resizing, check the actual target page with read-only DOM evaluation: `({width:window.innerWidth,height:window.innerHeight})`. Verify the first saved image's dimensions immediately as well. A successful `viewport.set()` call alone is insufficient.
 4. The first run showed that newly created tabs did not inherit the override, and a later browser-level resize affected a different tab from the one being captured. Keeping only one capture tab avoids that ambiguity. Do not assume a resize affects an existing target when other tabs are present; verify it.
@@ -30,7 +30,7 @@ Read the screenshot documentation once. In the first run, IAB's screenshot API r
 
 ## Discovery and navigation
 
-Read all dashboard links from the folder's search results table, including any subsequent result pages. Save each real title and href. Use one DOM extraction of those links rather than six separate lookups. Inspect each dashboard's `tab` roles once; store names in display order. Recheck tabs after selection for nested tab layouts.
+For each discovered language, read all project dashboard links from its nested `evcc/<lang>` folder, including subsequent result pages, and reconcile them with the refresh inventory. Keep language-suffixed UIDs, translated `dtab` parameters, tags and dropdown filters intact; follow same-language navigation only. Save each real title and href. Use one DOM extraction of those links rather than six separate lookups. Inspect each dashboard's `tab` roles once; store names in display order. Recheck tabs after selection for nested tab layouts.
 
 Use documented Playwright locators grounded in the current snapshot, for example `getByRole('tab', {name:'Finances', exact:true})`. After an action, inspect the resulting state before deciding the next action. Avoid printing full accessibility/DOM trees repeatedly: after initial discovery, return selected tab, time range, loading/error lines, and relevant panel data only. Parse URL parameters locally and print only the required kiosk/range/tab values; repeatedly printing full URLs with every default variable adds no useful evidence. Batch saving a verified view, selecting the next observed tab, and inspecting its state into one call. On the next call, wait for completion and inspect its data before capture; do not mistake the immediate post-click shell for readiness.
 
@@ -49,7 +49,8 @@ Use the dashboard timezone for calendar boundaries. Preserve uppercase `M` for m
 const captureUrl = new URL(discoveredDashboardUrl);
 captureUrl.searchParams.set("kiosk", "true");
 captureUrl.searchParams.set("theme", "light");
-// Match the actual discovered dashboard title to the range table above.
+// Match the corresponding English source dashboard/file to the range table above.
+// Localized titles differ; Mobile viewport rules also follow source identity.
 // Example for Month; use now-1y/y for Year, now-1d/d for one-day views.
 captureUrl.searchParams.set("from", "now-1M/M");
 captureUrl.searchParams.set("to", "now-1M/M");
@@ -77,9 +78,9 @@ The requested output is a top-of-page viewport capture. Panels below the viewpor
 
 ## Save and record without state bugs
 
-Create a fresh temporary directory under `internal/codex/` per run, with a manifest entry per expected view. Record dashboard title, UID as internal identity only, tab label, title-derived screenshot basename, and expected dimensions. Keep discovery order for gallery sections and the dashboard's tab order for screenshots.
+Create a fresh temporary directory under `internal/codex/` per run, with a manifest entry per expected view. Record language, corresponding English source file/identity, localized dashboard title, UID as internal identity only, actual localized tab label, language-specific output path, title-derived screenshot basename, and expected dimensions. Keep discovery order for gallery sections and the dashboard's tab order for screenshots.
 
-For every successful capture, save the image and immediately persist its manifest entry to disk. Key records by UID plus tab identity, and replace that key on recapture instead of appending a duplicate. Store the actual capture URL with each record so kiosk mode, Light mode, the required calendar bounds, and tab identity can be checked without revisiting completed pages. In the first run a helper closure reassigned a REPL array while later calls saw an older binding; the manifest retained only six records although 18 images existed. Avoid closure-based reassignment of top-level REPL arrays. Read/update/write the on-disk manifest, or use one stable object without rebinding it. Before generating the gallery, compare its entries with the **discovered expected views**, not just a hardcoded total or the number of image files present.
+For every successful capture, save the image and immediately persist its manifest entry to disk. Key records by language, UID, and tab identity, and replace that key on recapture instead of appending a duplicate. Store the actual capture URL with each record so kiosk mode, Light mode, the required calendar bounds, and tab identity can be checked without revisiting completed pages. In the first run a helper closure reassigned a REPL array while later calls saw an older binding; the manifest retained only six records although 18 images existed. Avoid closure-based reassignment of top-level REPL arrays. Read/update/write the on-disk manifest, or use one stable object without rebinding it. Before generating the gallery, compare its entries with the **discovered expected views**, not just a hardcoded total or the number of image files present.
 
 Use `await tab.screenshot({fullPage:false})`. Save screenshot bytes using the CUA runtime's filesystem support. Never write credentials to capture files or manifests. Keep intermediate manifests under the Git-ignored `internal/codex/` directory.
 
@@ -103,6 +104,6 @@ width, height = struct.unpack('>II', Path(png_path).read_bytes()[16:24])
 
 Verify all images are 1600×1200 except Mobile at 730×1200. Fail before presenting completion if any dimension is wrong; recapture the affected view at the correct viewport. Never rescale it to pass validation.
 
-Generate `dashboards.md` from the complete manifest, with `# Dashboard`, actual titles as H2, tab names as H3, a brief English description immediately above each screenshot based on its visible content, and relative image links. Describe Today, Today - Mobile, and every Today - Details tab as today’s real-time views, using “today” rather than “yesterday”; retain Yesterday as the screenshot range to illustrate a full day. Describe Month and Year as views of the current calendar month and current calendar year, respectively, while retaining the previous calendar month/year as capture ranges to illustrate complete periods. Verify all links resolve. Review each screenshot visually; small temporary thumbnails created with `sips -Z 400` made review economical. Thumbnail resizing is for QA only; deliver the untouched-size converted captures. Check for Light mode, the requested calendar period, loading placeholders, unexpected menus, wrong tabs, and errors. Report confirmed problems without silently fixing live dashboards.
+Generate `dashboards/dashboards.md` for English and `dashboards/dashboards_<lang>.md` for every non-English language from the complete manifest. Use only matching-language images, linked relative to the galleries in `dashboards/` (`../img/screenshots/` for English, `../img/screenshots/<lang>/` otherwise), localized headings, actual localized dashboard/tab titles, localized alt text, and a brief description in the gallery language immediately above each image. Use `# Dashboards` for English and translate it for the other galleries. Immediately below each gallery’s H1, add the language switcher specified in SKILL.md: native language names, the current language in bold, and sibling-relative links to every other generated gallery. Validate all switcher targets. Verify coverage per language against the refreshed inventory and all discovered tabs, not historical totals. Describe Today, Today - Mobile, and every Today - Details tab as today’s real-time views, using “today” rather than “yesterday”; retain Yesterday as the screenshot range to illustrate a full day. Describe Month and Year as views of the current calendar month and current calendar year, respectively, while retaining the previous calendar month/year as capture ranges to illustrate complete periods. Verify all links resolve. Review each screenshot visually; small temporary thumbnails created with `sips -Z 400` made review economical. Thumbnail resizing is for QA only; deliver the untouched-size converted captures. Check for Light mode, the requested calendar period, loading placeholders, unexpected menus, wrong tabs, and errors. Report confirmed problems without silently fixing live dashboards.
 
-Reset temporary viewport overrides and send the required CUA completion summary after the browser work is finished. Review git status and whitespace, then link the gallery and embed a representative final screenshot in the response. Leave commit/push to a separate instruction.
+Reset temporary viewport overrides and send the required CUA completion summary after the browser work is finished. Review git status and whitespace, then report counts per language, link every gallery and embed a representative final screenshot in the response. Leave commit/push to a separate instruction.

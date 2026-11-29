@@ -122,15 +122,15 @@
       "translation": "Jährliche Betriebskosten (€)"
     },
     "label-fe9567bb099d5b6c": {
-      "source_revision": "fe9567bb099d5b6c8d3ceda21e13f684258b968dcb0084a33064a1b4308c7f0f",
+      "source_revision": "c2bd1fa2e5f7057ab20964ef842909709a7d6ee5aa2922e16f5354451046110c",
       "translation": "Auf ein Jahr hochgerechnete Speicherersparnis"
     },
     "label-371a7d462b8abddc": {
-      "source_revision": "371a7d462b8abddc418c523764987b502cb0fc320543cf5e37a1e61fe3c34449",
+      "source_revision": "5dd11778ad3fc2797c56b4b1aec2122e6070bd4c1552c8910adb0beb0acb3d26",
       "translation": "Auf ein Jahr hochgerechneter Kapitalrückfluss"
     },
     "label-ec91626f958047bc": {
-      "source_revision": "ec91626f958047bcecf16d700d6341ceec7c6707031c2039f68c2c048b93465e",
+      "source_revision": "39ad50dc0009956447fae18b82643604abb3424fb221e03bc3bf5ce97d9c7eca",
       "translation": "Auf ein Jahr hochgerechnete Vollzyklen"
     },
     "label-30edc47c24de2727": {
@@ -698,7 +698,7 @@
       "translation": "Letzter Monat"
     },
     "label-79dbadfafdf492f1": {
-      "source_revision": "79dbadfafdf492f19f8a5c3fa9f729ac077af2fa19cf41ee0cff090a37032e0f",
+      "source_revision": "bce98f4de44be326122460650fda91becf3ee6ca5e5bcf8521ecfac92baf4e36",
       "translation": "Lineare Hochrechnung auf ein Jahr anhand der Tage mit positivem Hausverbrauch. Unvollständige Jahre sind saisonal verzerrt. Die Amortisation ist eine Schätzung. Bei jährlichen Einsparungen von null oder weniger wird keine endliche Amortisationsdauer angezeigt."
     },
     "label-122ef65c86ddde82": {

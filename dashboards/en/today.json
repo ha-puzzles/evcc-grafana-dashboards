@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "adsmz7v"
+    "name": "evcc-today"
   },
   "spec": {
     "annotations": [
@@ -27,7 +27,10 @@
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
           "name": "Annotations & Alerts",
-          "builtIn": true
+          "builtIn": true,
+          "legacyOptions": {
+            "type": "dashboard"
+          }
         }
       }
     ],
@@ -1230,7 +1233,7 @@
                   "links": [
                     {
                       "title": "More details...",
-                      "url": "/d/adddvtj?$__url_time_range&dtab=tarifs"
+                      "url": "/d/evcc-details?$__url_time_range&dtab=tarifs"
                     }
                   ]
                 },
@@ -1515,7 +1518,7 @@
                           {
                             "targetBlank": true,
                             "title": "More details: PV",
-                            "url": "/d/adddvtj?$__url_time_range&dtab=pv"
+                            "url": "/d/evcc-details?$__url_time_range&dtab=pv"
                           }
                         ]
                       },
@@ -1592,7 +1595,7 @@
                         "value": [
                           {
                             "title": "More details: Grid",
-                            "url": "/d/adddvtj?$__url_time_range&dtab=grid"
+                            "url": "/d/evcc-details?$__url_time_range&dtab=grid"
                           }
                         ]
                       },
@@ -1677,7 +1680,7 @@
                         "value": [
                           {
                             "title": "More details: Home consumption",
-                            "url": "/d/adddvtj?$__url_time_range&dtab=consumption"
+                            "url": "/d/evcc-details?$__url_time_range&dtab=consumption"
                           }
                         ]
                       },
@@ -2805,7 +2808,7 @@
                   "links": [
                     {
                       "title": "More details: Home consumption",
-                      "url": "/d/adddvtj?$__url_time_range&dtab=consumption"
+                      "url": "/d/evcc-details?$__url_time_range&dtab=consumption"
                     }
                   ],
                   "custom": {
@@ -3193,7 +3196,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
+        "url": "/d/evcc-today?orgId=1&from=now%2Fd&to=now%2Fd&refresh=10s",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3205,7 +3208,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
+        "url": "/d/evcc-today?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -3217,7 +3220,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adsmz7v?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
+        "url": "/d/evcc-today?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

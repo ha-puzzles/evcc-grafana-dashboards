@@ -2,7 +2,7 @@
   "kind": "Dashboard",
   "apiVersion": "dashboard.grafana.app/v2",
   "metadata": {
-    "name": "adddvtj-fr"
+    "name": "evcc-details-fr"
   },
   "spec": {
     "annotations": [
@@ -2785,7 +2785,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -3995,7 +3995,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -4005,6 +4005,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -4408,7 +4410,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -4581,7 +4583,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.2",
+            "version": "13.1.1",
             "spec": {
               "options": {
                 "annotations": {
@@ -4591,6 +4593,8 @@
                 "legend": {
                   "calcs": [],
                   "displayMode": "list",
+                  "enableFacetedFilter": false,
+                  "overflow": "ellipsis",
                   "placement": "bottom",
                   "showLegend": true
                 },
@@ -5482,7 +5486,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adddvtj-fr?orgId=1&from=now%2Fd&to=now%2Fd&timezone=browser&refresh=10s",
+        "url": "/d/evcc-details-fr?orgId=1&from=now%2Fd&to=now%2Fd&timezone=browser&refresh=10s",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -5494,7 +5498,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adddvtj-fr?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd&timezone=browser",
+        "url": "/d/evcc-details-fr?orgId=1&from=now-1d%2Fd&to=now-1d%2Fd&timezone=browser",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,
@@ -5506,7 +5510,7 @@
         "type": "link",
         "icon": "dashboard",
         "tooltip": "",
-        "url": "/d/adddvtj-fr?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd&timezone=browser",
+        "url": "/d/evcc-details-fr?orgId=1&from=now-2d%2Fd&to=now-2d%2Fd&timezone=browser",
         "tags": [],
         "asDropdown": false,
         "targetBlank": false,

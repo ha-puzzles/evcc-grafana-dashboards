@@ -942,8 +942,8 @@
       ]
     },
     "label-fe9567bb099d5b6c": {
-      "source": "Annualised battery savings",
-      "revision": "fe9567bb099d5b6c8d3ceda21e13f684258b968dcb0084a33064a1b4308c7f0f",
+      "source": "Annualized battery savings",
+      "revision": "c2bd1fa2e5f7057ab20964ef842909709a7d6ee5aa2922e16f5354451046110c",
       "occurrences": [
         {
           "file": "all-time.json",
@@ -953,8 +953,8 @@
       ]
     },
     "label-371a7d462b8abddc": {
-      "source": "Annualised capital returned",
-      "revision": "371a7d462b8abddc418c523764987b502cb0fc320543cf5e37a1e61fe3c34449",
+      "source": "Annualized capital returned",
+      "revision": "5dd11778ad3fc2797c56b4b1aec2122e6070bd4c1552c8910adb0beb0acb3d26",
       "occurrences": [
         {
           "file": "all-time.json",
@@ -964,8 +964,8 @@
       ]
     },
     "label-ec91626f958047bc": {
-      "source": "Annualised full cycles",
-      "revision": "ec91626f958047bcecf16d700d6341ceec7c6707031c2039f68c2c048b93465e",
+      "source": "Annualized full cycles",
+      "revision": "39ad50dc0009956447fae18b82643604abb3424fb221e03bc3bf5ce97d9c7eca",
       "occurrences": [
         {
           "file": "all-time.json",
@@ -3371,8 +3371,8 @@
       ]
     },
     "label-79dbadfafdf492f1": {
-      "source": "Linear annualisation from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
-      "revision": "79dbadfafdf492f19f8a5c3fa9f729ac077af2fa19cf41ee0cff090a37032e0f",
+      "source": "Linear annualization from days with positive home consumption. Partial years are seasonally biased. Payback is an estimate. No finite payback period is shown for non-positive annual savings.",
+      "revision": "bce98f4de44be326122460650fda91becf3ee6ca5e5bcf8521ecfac92baf4e36",
       "occurrences": [
         {
           "file": "all-time.json",
