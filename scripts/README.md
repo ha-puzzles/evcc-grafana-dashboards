@@ -23,7 +23,7 @@ This requires a proper [installation of Victoria Metrics](../vm-installation.md)
 6. Configure the following scheduled executions using `crontab -e`:
    ```
    5 0 * * * /usr/bin/python3 <PATH_TO_SCRIPT>/evcc-vm-aggregate.py --yesterday >> /var/log/evcc-grafana-dashboards.log 2>&1
-*/15 * * * * /usr/bin/python3 <PATH_TO_SCRIPT>/evcc-vm-aggregate.py --today >> /var/log/evcc-grafana-dashboards.log 2>&1
+   */15 * * * * /usr/bin/python3 <PATH_TO_SCRIPT>/evcc-vm-aggregate.py --today >> /var/log/evcc-grafana-dashboards.log 2>&1
    ```
    Replace `<PATH_TO_SCRIPT>` with the path where the script was saved.
 
