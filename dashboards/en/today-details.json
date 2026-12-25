@@ -50,7 +50,7 @@
                       "spec": {
                         "editorMode": "code",
                         "exemplar": false,
-                        "expr": "chargeCurrents_l1{loadpoint=\"$loadpoint\"}",
+                        "expr": "chargeCurrents_l1{loadpoint=~\"$loadpoint\"}",
                         "format": "time_series",
                         "instant": false,
                         "interval": "",
@@ -75,7 +75,7 @@
                       "spec": {
                         "editorMode": "code",
                         "exemplar": false,
-                        "expr": "chargeCurrents_l2{loadpoint=\"$loadpoint\"}",
+                        "expr": "chargeCurrents_l2{loadpoint=~\"$loadpoint\"}",
                         "format": "time_series",
                         "instant": false,
                         "interval": "",
@@ -100,7 +100,7 @@
                       "spec": {
                         "editorMode": "code",
                         "exemplar": false,
-                        "expr": "chargeCurrents_l3{loadpoint=\"$loadpoint\"}",
+                        "expr": "chargeCurrents_l3{loadpoint=~\"$loadpoint\"}",
                         "format": "time_series",
                         "instant": false,
                         "interval": "",
@@ -527,7 +527,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(chargePower_value {loadpoint=\"$loadpoint\"})",
+                        "expr": "avg(chargePower_value {loadpoint=~\"$loadpoint\"})",
                         "format": "time_series",
                         "legendFormat": "chargePower",
                         "range": true
@@ -661,7 +661,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(phasesActive_value{loadpoint=\"$loadpoint\"}) < 2",
+                        "expr": "avg(phasesActive_value{loadpoint=~\"$loadpoint\"}) < 2",
                         "format": "time_series",
                         "interval": "1m",
                         "legendFormat": "1P",
@@ -684,7 +684,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(phasesActive_value{loadpoint=\"$loadpoint\"}) > 2",
+                        "expr": "avg(phasesActive_value{loadpoint=~\"$loadpoint\"}) > 2",
                         "format": "time_series",
                         "interval": "1m",
                         "legendFormat": "3P",
@@ -4723,7 +4723,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(phasesActive_value{loadpoint=\"$loadpoint\"})",
+                        "expr": "avg(phasesActive_value{loadpoint=~\"$loadpoint\"})",
                         "format": "time_series",
                         "interval": "$energySampleInterval",
                         "legendFormat": "1P",
@@ -4839,7 +4839,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(chargeCurrents_l1 {loadpoint=\"$loadpoint\"})",
+                        "expr": "avg(chargeCurrents_l1 {loadpoint=~\"$loadpoint\"})",
                         "format": "time_series",
                         "legendFormat": "currentL1",
                         "range": true
@@ -4861,7 +4861,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(chargeCurrents_l2 {loadpoint=\"$loadpoint\"})",
+                        "expr": "avg(chargeCurrents_l2 {loadpoint=~\"$loadpoint\"})",
                         "format": "time_series",
                         "legendFormat": "currentL2",
                         "range": true
@@ -4883,7 +4883,7 @@
                       "version": "v0",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg(chargeCurrents_l3 {loadpoint=\"$loadpoint\"})",
+                        "expr": "avg(chargeCurrents_l3 {loadpoint=~\"$loadpoint\"})",
                         "format": "time_series",
                         "legendFormat": "currentL3",
                         "range": true
