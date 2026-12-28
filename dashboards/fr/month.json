@@ -761,7 +761,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomie"
+                        "value": "Taux d’autonomie"
                       }
                     ]
                   },
@@ -785,7 +785,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Taux d’autonomie"
+                        "value": "Autoconsommation"
                       }
                     ]
                   }
@@ -3706,7 +3706,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Taux d’autonomie"
+                        "value": "Autoconsommation"
                       }
                     ]
                   },
@@ -3725,7 +3725,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomie"
+                        "value": "Taux d’autonomie"
                       }
                     ]
                   }

@@ -4824,7 +4824,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomie"
+                        "value": "Taux d’autonomie"
                       }
                     ]
                   },
@@ -5039,7 +5039,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomie"
+                        "value": "Taux d’autonomie"
                       }
                     ]
                   }

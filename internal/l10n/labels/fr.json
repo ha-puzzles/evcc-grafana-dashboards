@@ -1112,6 +1112,26 @@
     "label-4b4a11941711b09d": {
       "source_revision": "4b4a11941711b09d55de38fba1ab13b34458024639d5bec7f9e7906c1fd4603f",
       "translation": "Plus de détails : PV"
+    },
+    "label-9f8e9e9e86aed034": {
+      "source_revision": "9f8e9e9e86aed03476ed2915c1665da9664b5df9b1e5b4af5bbacea82b6380fa",
+      "translation": "Coûts annuels d’achat d’électricité au réseau"
+    },
+    "label-f4f7f00c937c9661": {
+      "source_revision": "f4f7f00c937c966143401ea268fc920052a9fc0cf134fd86948046f7d92a819a",
+      "translation": "Coûts nets annuels d’électricité"
+    },
+    "label-ce9b3cacb8568c44": {
+      "source_revision": "ce9b3cacb8568c447aaf0746edec879d0f408eacc3aedc89f251d679bb63ce2d",
+      "translation": "Coûts d’achat d’électricité au réseau moins les revenus d’injection. Les valeurs négatives indiquent un revenu net."
+    },
+    "label-65baf2ce9968c6b0": {
+      "source_revision": "65baf2ce9968c6b0c20328840ba982861ba23f98c6e05c5491135f0df09cf491",
+      "translation": "Coûts mensuels d’achat d’électricité au réseau par année"
+    },
+    "label-72d7c0d5006034ee": {
+      "source_revision": "72d7c0d5006034ee28473b6b2dabed0934e522815ead8c945268837fe97d4a87",
+      "translation": "Coûts nets mensuels d’électricité par année"
     }
   }
 }

@@ -761,7 +761,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomía"
+                        "value": "Grado de autosuficiencia"
                       }
                     ]
                   },
@@ -785,7 +785,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Grado de autosuficiencia"
+                        "value": "Autoconsumo"
                       }
                     ]
                   }
@@ -3706,7 +3706,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Grado de autosuficiencia"
+                        "value": "Autoconsumo"
                       }
                     ]
                   },
@@ -3725,7 +3725,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomía"
+                        "value": "Grado de autosuficiencia"
                       }
                     ]
                   }
