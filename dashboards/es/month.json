@@ -679,29 +679,6 @@
                     "refId": "selfSufficiency",
                     "hidden": false
                   }
-                },
-                {
-                  "kind": "PanelQuery",
-                  "spec": {
-                    "query": {
-                      "kind": "DataQuery",
-                      "group": "victoriametrics-metrics-datasource",
-                      "version": "v0",
-                      "spec": {
-                        "editorMode": "code",
-                        "expr": "range_avg(avg(max_over_time(greenShareHomeDaily[1d])))",
-                        "format": "time_series",
-                        "interval": "1d",
-                        "legendFormat": "greenShare",
-                        "range": true
-                      },
-                      "labels": {
-                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
-                      }
-                    },
-                    "refId": "greenShare",
-                    "hidden": false
-                  }
                 }
               ],
               "transformations": [],
@@ -809,35 +786,6 @@
                       {
                         "id": "displayName",
                         "value": "Grado de autosuficiencia"
-                      }
-                    ]
-                  },
-                  {
-                    "matcher": {
-                      "id": "byName",
-                      "scope": "series",
-                      "options": "greenShare"
-                    },
-                    "properties": [
-                      {
-                        "id": "thresholds",
-                        "value": {
-                          "mode": "absolute",
-                          "steps": [
-                            {
-                              "color": "text",
-                              "value": 0
-                            },
-                            {
-                              "color": "green",
-                              "value": 0.8
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "id": "displayName",
-                        "value": "Porcentaje de electricidad verde"
                       }
                     ]
                   }
@@ -3659,29 +3607,6 @@
                     "refId": "selfSufficiency",
                     "hidden": false
                   }
-                },
-                {
-                  "kind": "PanelQuery",
-                  "spec": {
-                    "query": {
-                      "kind": "DataQuery",
-                      "group": "victoriametrics-metrics-datasource",
-                      "version": "v0",
-                      "spec": {
-                        "editorMode": "code",
-                        "expr": "avg(max_over_time(greenShareHomeDaily[1d]))",
-                        "format": "time_series",
-                        "interval": "1d",
-                        "legendFormat": "greenShare",
-                        "range": true
-                      },
-                      "labels": {
-                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
-                      }
-                    },
-                    "refId": "greenShare",
-                    "hidden": false
-                  }
                 }
               ],
               "transformations": [],
@@ -3801,26 +3726,6 @@
                       {
                         "id": "displayName",
                         "value": "Autonomía"
-                      }
-                    ]
-                  },
-                  {
-                    "matcher": {
-                      "id": "byName",
-                      "scope": "series",
-                      "options": "greenShare"
-                    },
-                    "properties": [
-                      {
-                        "id": "color",
-                        "value": {
-                          "fixedColor": "green",
-                          "mode": "fixed"
-                        }
-                      },
-                      {
-                        "id": "displayName",
-                        "value": "Porcentaje de electricidad verde"
                       }
                     ]
                   }

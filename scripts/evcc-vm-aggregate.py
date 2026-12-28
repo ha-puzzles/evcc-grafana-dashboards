@@ -22,7 +22,7 @@ AGGREGATED_METRICS = (
     'batteryEnergyDischargedDaily', 'batteryEnergyChargedDaily',
     'loadpointEnergyDaily', 'auxEnergyDaily', 'extEnergyDaily', 'consumerEnergyDaily',
     'energyPriceBoughtDaily', 'energyPriceSoldDaily', 'energyPriceMaxDaily',
-    'energyPriceMinDaily', 'energyPriceAvgDaily', 'greenShareHomeDaily',
+    'energyPriceMinDaily', 'energyPriceAvgDaily',
     'batterySocMaxDaily', 'batterySocMinDaily', 'vehicleOdometerMaxDaily',
     'vehicleEnergyDaily', 'potentialHomeDailyPrice', 'potentialLoadpointDailyPrice',
     'energyDischargeDailyPrice', 'energyChargeDailyPrice',
@@ -421,7 +421,6 @@ class Aggregator:
         self.energy('extEnergyDaily', 'extPower_value{title!=""}', 'positive', 'title', 1)
         self.energy('consumerEnergyDaily', 'consumersPower_value{title!=""}', 'positive', 'title', 1)
         self.statistic('vehicleOdometerMaxDaily', f'max by(vehicle)(max_over_time(vehicleOdometer_value{{vehicle!=""}}[{window}] offset 1ms))', 'vehicle')
-        self.statistic('greenShareHomeDaily', f'avg(avg_over_time(greenShareHome_value[{window}] offset 1ms))')
         grid_prices = self.prices('tariffGrid_value', 'last')
         feed_prices = self.prices('tariffFeedIn_value', 'last')
         charge_prices = self.prices('tariffPriceLoadpoints_value', 'mean')

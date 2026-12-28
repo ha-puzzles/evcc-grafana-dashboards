@@ -120,7 +120,6 @@ energy and cost values cover only elapsed complete sample intervals.
 | `energyPriceMaxDaily` | `tariffGrid_value` | Maximum grid tariff recorded during the day. |
 | `energyPriceMinDaily` | `tariffGrid_value` | Minimum grid tariff recorded during the day. |
 | `energyPriceAvgDaily` | `tariffGrid_value` | Arithmetic mean of the day's raw grid tariff samples; not weighted by energy consumption. |
-| `greenShareHomeDaily` | `greenShareHome_value` | Daily mean green energy share for home consumption, retaining the source metric's unit. Means are calculated per source series, then averaged across series. |
 | `batterySocMaxDaily` | `batterySoc_value{id=""}` | Maximum daily home battery state of charge in percent; readings outside 0–100% are excluded. |
 | `batterySocMinDaily` | `batterySoc_value{id=""}` | Minimum daily home battery state of charge in percent; zero and readings outside 0–100% are excluded. |
 | `vehicleOdometerMaxDaily` | `vehicleOdometer_value{vehicle!=""}` | Maximum daily odometer reading per `vehicle`, retaining the source metric's unit. |

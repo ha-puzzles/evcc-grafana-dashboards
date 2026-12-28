@@ -69,7 +69,6 @@ AGGREGATED_METRICS=(
     "energyPriceMaxDaily"
     "energyPriceMinDaily"
     "energyPriceAvgDaily"
-    "greenShareHomeDaily"
     "batterySocMaxDaily"
     "batterySocMinDaily"
     "vehicleOdometerMaxDaily"
@@ -549,7 +548,6 @@ aggregateDay() {
     aggregateEnergy extEnergyDaily 'extPower_value{title!=""}' positive title 1 || return 1
     aggregateEnergy consumerEnergyDaily 'consumersPower_value{title!=""}' positive title 1 || return 1
     aggregateStatistic vehicleOdometerMaxDaily "max by(vehicle)(max_over_time(vehicleOdometer_value{vehicle!=\"\"}[$window] offset 1ms))" vehicle || return 1
-    aggregateStatistic greenShareHomeDaily "avg(avg_over_time(greenShareHome_value[$window] offset 1ms))" || return 1
 
     grid_prices=$(tariffMatrix tariffGrid_value last) || return 1
     feed_prices=$(tariffMatrix tariffFeedIn_value last) || return 1

@@ -2634,47 +2634,6 @@
         }
       ]
     },
-    "label-7d2b223e31896061": {
-      "source": "Green share",
-      "revision": "7d2b223e318960618c38b881e8c1d98646a57052aa91ec30aa3402f850ed4a37",
-      "occurrences": [
-        {
-          "file": "all-time.json",
-          "pointer": "/spec/elements/panel-37/spec/vizConfig/spec/fieldConfig/overrides/2/properties/1/value",
-          "identity": "panel:37:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "month.json",
-          "pointer": "/spec/elements/panel-24/spec/vizConfig/spec/fieldConfig/overrides/2/properties/1/value",
-          "identity": "panel:24:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "month.json",
-          "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/2/properties/1/value",
-          "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "today-mobile.json",
-          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
-          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "today.json",
-          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
-          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "year.json",
-          "pointer": "/spec/elements/panel-75/spec/vizConfig/spec/fieldConfig/overrides/2/properties/1/value",
-          "identity": "panel:75:override:{\"id\": \"byName\", \"options\": \"greenShare\", \"scope\": \"series\"}:displayName"
-        },
-        {
-          "file": "year.json",
-          "pointer": "/spec/elements/panel-76/spec/vizConfig/spec/fieldConfig/overrides/2/properties/1/value",
-          "identity": "panel:76:override:{\"id\": \"byName\", \"options\": \"Value #greenShare\", \"scope\": \"series\"}:displayName"
-        }
-      ]
-    },
     "label-0d7d12ac624c66e6": {
       "source": "Grid",
       "revision": "0d7d12ac624c66e687f98a68ce621c8a44531d5da1db7d0005aa215e2f1d964f",

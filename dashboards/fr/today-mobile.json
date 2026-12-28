@@ -592,28 +592,6 @@
                     "refId": "selfConsumption",
                     "hidden": false
                   }
-                },
-                {
-                  "kind": "PanelQuery",
-                  "spec": {
-                    "query": {
-                      "kind": "DataQuery",
-                      "group": "victoriametrics-metrics-datasource",
-                      "version": "v0",
-                      "spec": {
-                        "editorMode": "code",
-                        "expr": "range_avg(greenShareHome_value)",
-                        "format": "time_series",
-                        "legendFormat": "greenShare",
-                        "range": true
-                      },
-                      "labels": {
-                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
-                      }
-                    },
-                    "refId": "greenShare",
-                    "hidden": false
-                  }
                 }
               ],
               "transformations": [],
@@ -729,35 +707,6 @@
                       {
                         "id": "displayName",
                         "value": "Autoconsommation"
-                      }
-                    ]
-                  },
-                  {
-                    "matcher": {
-                      "id": "byName",
-                      "scope": "series",
-                      "options": "greenShare"
-                    },
-                    "properties": [
-                      {
-                        "id": "displayName",
-                        "value": "Part d’électricité verte"
-                      },
-                      {
-                        "id": "thresholds",
-                        "value": {
-                          "mode": "absolute",
-                          "steps": [
-                            {
-                              "color": "text",
-                              "value": 0
-                            },
-                            {
-                              "color": "green",
-                              "value": 0.8
-                            }
-                          ]
-                        }
                       }
                     ]
                   }
