@@ -761,7 +761,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomy"
+                        "value": "Self-sufficiency"
                       }
                     ]
                   },
@@ -785,7 +785,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Self-sufficiency"
+                        "value": "Self-consumption"
                       }
                     ]
                   }
@@ -2309,7 +2309,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Battery self consumption"
+                        "value": "Battery self-consumption"
                       }
                     ]
                   }
@@ -3345,7 +3345,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Battery self consumption"
+                        "value": "Battery self-consumption"
                       }
                     ]
                   }
@@ -3706,7 +3706,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Self-sufficiency"
+                        "value": "Self-consumption"
                       }
                     ]
                   },
@@ -3725,7 +3725,7 @@
                       },
                       {
                         "id": "displayName",
-                        "value": "Autonomy"
+                        "value": "Self-sufficiency"
                       }
                     ]
                   }

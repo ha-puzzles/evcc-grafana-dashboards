@@ -67,6 +67,16 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byRegexp\", \"options\": \"^\\\\d{4}$\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byRegexp\", \"options\": \"^\\\\d{4}$\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byRegexp\", \"options\": \"^\\\\d{4}$\"}:displayName"
         }
       ]
     },
@@ -123,6 +133,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2023\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2023\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2023\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2023\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/2/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2023\"}:displayName"
         }
       ]
     },
@@ -179,6 +209,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/3/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2024\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/3/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2024\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/3/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2024\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/3/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2024\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/3/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2024\"}:displayName"
         }
       ]
     },
@@ -235,6 +285,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/4/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2025\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/4/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2025\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/4/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2025\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/4/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2025\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/4/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2025\"}:displayName"
         }
       ]
     },
@@ -291,6 +361,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/5/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2026\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/5/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2026\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/5/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2026\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/5/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2026\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/5/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2026\"}:displayName"
         }
       ]
     },
@@ -347,6 +437,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/6/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2027\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/6/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2027\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/6/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2027\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/6/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2027\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/6/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2027\"}:displayName"
         }
       ]
     },
@@ -403,6 +513,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/7/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2028\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/7/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2028\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/7/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2028\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/7/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2028\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/7/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2028\"}:displayName"
         }
       ]
     },
@@ -459,6 +589,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/8/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2029\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/8/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2029\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/8/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2029\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/8/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2029\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/8/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2029\"}:displayName"
         }
       ]
     },
@@ -515,6 +665,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/9/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2030\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/9/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2030\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/9/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2030\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/9/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2030\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/9/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2030\"}:displayName"
         }
       ]
     },
@@ -571,6 +741,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/10/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2031\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/10/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2031\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/10/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2031\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/10/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2031\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/10/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2031\"}:displayName"
         }
       ]
     },
@@ -627,6 +817,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/11/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2032\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/11/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2032\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/11/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2032\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/11/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2032\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/11/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2032\"}:displayName"
         }
       ]
     },
@@ -683,6 +893,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/12/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2033\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/12/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2033\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/12/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2033\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/12/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2033\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/12/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2033\"}:displayName"
         }
       ]
     },
@@ -739,6 +969,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/13/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2034\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/13/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2034\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/13/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2034\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/13/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2034\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/13/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2034\"}:displayName"
         }
       ]
     },
@@ -795,6 +1045,26 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/14/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"2035\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/14/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"2035\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/14/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"2035\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/14/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"2035\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/14/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"2035\"}:displayName"
         }
       ]
     },
@@ -908,6 +1178,17 @@
         }
       ]
     },
+    "label-9f8e9e9e86aed034": {
+      "source": "Annual grid import costs",
+      "revision": "9f8e9e9e86aed03476ed2915c1665da9664b5df9b1e5b4af5bbacea82b6380fa",
+      "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/title",
+          "identity": "panel:39:/spec/elements/panel-39/spec/title"
+        }
+      ]
+    },
     "label-86a612177586ce5b": {
       "source": "Annual home consumption",
       "revision": "86a612177586ce5b871e4253229357a8d1e7bc29d8595109b07868f65c7fc2e9",
@@ -916,6 +1197,17 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-29/spec/title",
           "identity": "panel:29:/spec/elements/panel-29/spec/title"
+        }
+      ]
+    },
+    "label-f4f7f00c937c9661": {
+      "source": "Annual net electricity costs",
+      "revision": "f4f7f00c937c966143401ea268fc920052a9fc0cf134fd86948046f7d92a819a",
+      "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/title",
+          "identity": "panel:41:/spec/elements/panel-41/spec/title"
         }
       ]
     },
@@ -971,47 +1263,6 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/3/properties/2/value",
           "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"totalCycles\"}:displayName"
-        }
-      ]
-    },
-    "label-30edc47c24de2727": {
-      "source": "Autonomy",
-      "revision": "30edc47c24de2727a86d50ba88c3516db28c0494a7c5f0b127e4329e855c6840",
-      "occurrences": [
-        {
-          "file": "all-time.json",
-          "pointer": "/spec/elements/panel-37/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
-          "identity": "panel:37:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "month.json",
-          "pointer": "/spec/elements/panel-24/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
-          "identity": "panel:24:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "month.json",
-          "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
-          "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "today-mobile.json",
-          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
-          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "today.json",
-          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
-          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "year.json",
-          "pointer": "/spec/elements/panel-75/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
-          "identity": "panel:75:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
-        },
-        {
-          "file": "year.json",
-          "pointer": "/spec/elements/panel-76/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
-          "identity": "panel:76:override:{\"id\": \"byName\", \"options\": \"Value #autonomy\", \"scope\": \"series\"}:displayName"
         }
       ]
     },
@@ -1407,9 +1658,9 @@
         }
       ]
     },
-    "label-5ddfd1921efbbdb6": {
-      "source": "Battery self consumption",
-      "revision": "5ddfd1921efbbdb636340fb4930e6bc162f42d8119ceab04a65ded4fe1bd9158",
+    "label-8a3f04cce66b23d3": {
+      "source": "Battery self-consumption",
+      "revision": "8a3f04cce66b23d343d2d6216f79b0198a93b8e0723e70111f2242f4d6dc50c1",
       "occurrences": [
         {
           "file": "month.json",
@@ -1420,13 +1671,7 @@
           "file": "month.json",
           "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/3/properties/1/value",
           "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"batteryEnergy\"}:displayName"
-        }
-      ]
-    },
-    "label-8a3f04cce66b23d3": {
-      "source": "Battery self-consumption",
-      "revision": "8a3f04cce66b23d343d2d6216f79b0198a93b8e0723e70111f2242f4d6dc50c1",
-      "occurrences": [
+        },
         {
           "file": "year.json",
           "pointer": "/spec/elements/panel-70/spec/vizConfig/spec/fieldConfig/overrides/3/properties/1/value",
@@ -2800,6 +3045,22 @@
         }
       ]
     },
+    "label-ce9b3cacb8568c44": {
+      "source": "Grid import costs minus feed-in revenue. Negative values indicate net revenue.",
+      "revision": "ce9b3cacb8568c447aaf0746edec879d0f408eacc3aedc89f251d679bb63ce2d",
+      "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/description",
+          "identity": "panel:41:/spec/elements/panel-41/spec/description"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/description",
+          "identity": "panel:42:/spec/elements/panel-42/spec/description"
+        }
+      ]
+    },
     "label-5a6afdc3b281f94c": {
       "source": "Grid purchase costs",
       "revision": "5a6afdc3b281f94ceb75202584d6c12d0cedcaa60ef2454699fcd3aa97b6034c",
@@ -3669,6 +3930,16 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-34/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
           "identity": "panel:34:override:{\"id\": \"byName\", \"options\": \"monthOfYear\\\\year\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"monthOfYear\\\\year\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"monthOfYear\\\\year\"}:displayName"
         }
       ]
     },
@@ -3797,6 +4068,22 @@
         }
       ]
     },
+    "label-65baf2ce9968c6b0": {
+      "source": "Monthly grid import costs by year",
+      "revision": "65baf2ce9968c6b0c20328840ba982861ba23f98c6e05c5491135f0df09cf491",
+      "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/title",
+          "identity": "panel:40:/spec/elements/panel-40/spec/title"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-40/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
+          "identity": "panel:40:override:{\"id\": \"byName\", \"options\": \"Value\"}:displayName"
+        }
+      ]
+    },
     "label-e13ae4a91351d9d5": {
       "source": "Monthly home consumption by year",
       "revision": "e13ae4a91351d9d5da400f6fd4cbea6f4d6e97b9ebd3595ec08360556f43a072",
@@ -3810,6 +4097,22 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-14/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
           "identity": "panel:14:override:{\"id\": \"byName\", \"options\": \"Value\"}:displayName"
+        }
+      ]
+    },
+    "label-72d7c0d5006034ee": {
+      "source": "Monthly net electricity costs by year",
+      "revision": "72d7c0d5006034ee28473b6b2dabed0934e522815ead8c945268837fe97d4a87",
+      "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/title",
+          "identity": "panel:42:/spec/elements/panel-42/spec/title"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-42/spec/vizConfig/spec/fieldConfig/overrides/0/properties/0/value",
+          "identity": "panel:42:override:{\"id\": \"byName\", \"options\": \"Value\"}:displayName"
         }
       ]
     },
@@ -4488,10 +4791,25 @@
         }
       ]
     },
-    "label-9360c1ad72f5bd01": {
-      "source": "Self consumption",
-      "revision": "9360c1ad72f5bd01110ce013c2c2b4136ee107f01ce51261c926dac0ce7eee54",
+    "label-7e5033db5aa722e8": {
+      "source": "Self-consumption",
+      "revision": "7e5033db5aa722e8b9413cee7763d24af5972f72e7304d154585fbf3895abc6d",
       "occurrences": [
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-37/spec/vizConfig/spec/fieldConfig/overrides/1/properties/2/value",
+          "identity": "panel:37:override:{\"id\": \"byName\", \"options\": \"selfConsumption\"}:displayName"
+        },
+        {
+          "file": "month.json",
+          "pointer": "/spec/elements/panel-24/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
+          "identity": "panel:24:override:{\"id\": \"byName\", \"options\": \"selfSufficiency\"}:displayName"
+        },
+        {
+          "file": "month.json",
+          "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
+          "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"selfSufficiency\"}:displayName"
+        },
         {
           "file": "today-mobile.json",
           "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/1/properties/2/value",
@@ -4501,17 +4819,6 @@
           "file": "today.json",
           "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/1/properties/2/value",
           "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"selfConsumption\"}:displayName"
-        }
-      ]
-    },
-    "label-7e5033db5aa722e8": {
-      "source": "Self-consumption",
-      "revision": "7e5033db5aa722e8b9413cee7763d24af5972f72e7304d154585fbf3895abc6d",
-      "occurrences": [
-        {
-          "file": "all-time.json",
-          "pointer": "/spec/elements/panel-37/spec/vizConfig/spec/fieldConfig/overrides/1/properties/2/value",
-          "identity": "panel:37:override:{\"id\": \"byName\", \"options\": \"selfConsumption\"}:displayName"
         },
         {
           "file": "year.json",
@@ -4530,14 +4837,39 @@
       "revision": "1236b0d4c587954025f1b83fb781ad902d784a979beade6d5e64c3e3b93bdba5",
       "occurrences": [
         {
-          "file": "month.json",
-          "pointer": "/spec/elements/panel-24/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
-          "identity": "panel:24:override:{\"id\": \"byName\", \"options\": \"selfSufficiency\"}:displayName"
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-37/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
+          "identity": "panel:37:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
         },
         {
           "file": "month.json",
-          "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
-          "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"selfSufficiency\"}:displayName"
+          "pointer": "/spec/elements/panel-24/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
+          "identity": "panel:24:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
+        },
+        {
+          "file": "month.json",
+          "pointer": "/spec/elements/panel-6/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
+          "identity": "panel:6:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
+        },
+        {
+          "file": "today-mobile.json",
+          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
+          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
+        },
+        {
+          "file": "today.json",
+          "pointer": "/spec/elements/panel-64/spec/vizConfig/spec/fieldConfig/overrides/0/properties/2/value",
+          "identity": "panel:64:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
+        },
+        {
+          "file": "year.json",
+          "pointer": "/spec/elements/panel-75/spec/vizConfig/spec/fieldConfig/overrides/0/properties/1/value",
+          "identity": "panel:75:override:{\"id\": \"byName\", \"options\": \"autonomy\"}:displayName"
+        },
+        {
+          "file": "year.json",
+          "pointer": "/spec/elements/panel-76/spec/vizConfig/spec/fieldConfig/overrides/1/properties/1/value",
+          "identity": "panel:76:override:{\"id\": \"byName\", \"options\": \"Value #autonomy\", \"scope\": \"series\"}:displayName"
         }
       ]
     },
@@ -5105,6 +5437,16 @@
           "file": "all-time.json",
           "pointer": "/spec/elements/panel-36/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
           "identity": "panel:36:override:{\"id\": \"byName\", \"options\": \"period\\\\year\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-39/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
+          "identity": "panel:39:override:{\"id\": \"byName\", \"options\": \"period\\\\year\"}:displayName"
+        },
+        {
+          "file": "all-time.json",
+          "pointer": "/spec/elements/panel-41/spec/vizConfig/spec/fieldConfig/overrides/1/properties/0/value",
+          "identity": "panel:41:override:{\"id\": \"byName\", \"options\": \"period\\\\year\"}:displayName"
         }
       ]
     },
