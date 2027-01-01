@@ -6,13 +6,13 @@
 
 ### Energía
 
-Totales de energía, producción FV anual y mensual, consumo del hogar, energía de la red e indicadores clave de todo el período registrado.
+Totales de energía, producción FV anual y mensual, consumo del hogar y de los puntos de carga e indicadores clave de todo el período registrado.
 
 ![EVCC: Histórico completo — Energía](../img/screenshots/es/evcc-histórico-completo-energía.png)
 
 ### Finanzas
 
-Costes e ingresos de electricidad, amortización de la instalación FV y la batería, y costes de conducción de todo el período registrado.
+Costes e ingresos mensuales de electricidad, con comparaciones anuales y mensuales de los costes de importación de la red y los costes netos de electricidad de todo el período registrado.
 
 ![EVCC: Histórico completo — Finanzas](../img/screenshots/es/evcc-histórico-completo-finanzas.png)
 

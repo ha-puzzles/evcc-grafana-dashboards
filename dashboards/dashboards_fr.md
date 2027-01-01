@@ -6,13 +6,13 @@
 
 ### Énergie
 
-Totaux énergétiques, production PV annuelle et mensuelle, consommation du logement, prélèvement sur le réseau et indicateurs clés sur toute la période enregistrée.
+Totaux énergétiques, production PV annuelle et mensuelle, consommation du logement et des points de charge, et indicateurs clés sur toute la période enregistrée.
 
 ![EVCC : Historique complet — Énergie](../img/screenshots/fr/evcc-historique-complet-énergie.png)
 
 ### Finances
 
-Coûts et revenus de l’électricité, amortissement du PV et de la batterie, et coûts de déplacement sur toute la période enregistrée.
+Coûts et revenus mensuels de l’électricité, avec des comparaisons annuelles et mensuelles des coûts d’achat au réseau et des coûts nets d’électricité sur toute la période enregistrée.
 
 ![EVCC : Historique complet — Finances](../img/screenshots/fr/evcc-historique-complet-finances.png)
 

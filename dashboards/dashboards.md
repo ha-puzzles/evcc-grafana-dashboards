@@ -6,13 +6,13 @@
 
 ### Energy
 
-Energy totals, annual and monthly PV yield, home consumption, grid import, and key performance indicators over the full recorded period.
+Energy totals, annual and monthly PV yield, home and chargepoint consumption, and key performance indicators over the full recorded period.
 
 ![EVCC: All-time — Energy](../img/screenshots/evcc-all-time-energy.png)
 
 ### Finances
 
-Electricity costs and revenue, PV and battery payback, and vehicle driving costs over the full recorded period.
+Monthly electricity costs and revenue, with annual and monthly comparisons of grid import costs and net electricity costs over the full recorded period.
 
 ![EVCC: All-time — Finances](../img/screenshots/evcc-all-time-finances.png)
 
