@@ -9976,6 +9976,1824 @@
             }
           }
         }
+      },
+      "panel-43": {
+        "kind": "Panel",
+        "spec": {
+          "id": 43,
+          "title": "Consommation annuelle des points de charge",
+          "description": "Somme des consommations d’énergie de tous les points de charge.",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "victoriametrics-metrics-datasource",
+                      "version": "v0",
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "label_set(sum by(year)(last_over_time(loadpointEnergyDaily[$__range])),\"period\",\"total\")",
+                        "format": "table",
+                        "instant": true,
+                        "legendFormat": "energy",
+                        "range": false
+                      },
+                      "labels": {
+                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
+                      }
+                    },
+                    "refId": "energy",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [
+                {
+                  "kind": "Transformation",
+                  "group": "labelsToFields",
+                  "spec": {
+                    "options": {
+                      "mode": "columns"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "sortBy",
+                  "spec": {
+                    "options": {
+                      "sort": [
+                        {
+                          "field": "year"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "groupingToMatrix",
+                  "spec": {
+                    "options": {
+                      "columnField": "year",
+                      "rowField": "period",
+                      "valueField": "Value"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "organize",
+                  "spec": {
+                    "options": {
+                      "excludeByName": {},
+                      "indexByName": {},
+                      "orderBy": [
+                        {
+                          "desc": false,
+                          "type": "name"
+                        }
+                      ],
+                      "orderByMode": "auto",
+                      "renameByName": {}
+                    }
+                  }
+                }
+              ],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "barchart",
+            "version": "13.1.1",
+            "spec": {
+              "options": {
+                "barRadius": 0.2,
+                "barWidth": 0.7,
+                "fullHighlight": false,
+                "groupWidth": 1,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "overflow": "ellipsis",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "orientation": "vertical",
+                "showValue": "auto",
+                "stacking": "none",
+                "tooltip": {
+                  "hideZeros": false,
+                  "maxHeight": 600,
+                  "mode": "single",
+                  "sort": "none"
+                },
+                "xField": "period\\year",
+                "xTickLabelRotation": 0,
+                "xTickLabelSpacing": 300
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "unit": "watth",
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "red"
+                      },
+                      {
+                        "value": 0,
+                        "color": "green"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "fillOpacity": 80,
+                    "gradientMode": "none",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "lineWidth": 1,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": [
+                  {
+                    "matcher": {
+                      "id": "byRegexp",
+                      "options": "^\\d{4}$"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "${__field.name}"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "watth"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "period\\year"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Année"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "string"
+                      },
+                      {
+                        "id": "mappings",
+                        "value": [
+                          {
+                            "options": {
+                              "total": {
+                                "text": "Total"
+                              }
+                            },
+                            "type": "value"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2023"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2023"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#E0B400",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2024"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2024"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#73BF69",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2025"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2025"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#5794F2",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2026"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2026"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#B877D9",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2027"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2027"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF9830",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2028"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2028"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F2495C",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2029"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2029"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#56A64B",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2030"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2030"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#8AB8FF",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2031"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2031"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F4D598",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2032"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2032"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#CA95E5",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2033"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2033"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FFCB7D",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2034"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2034"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF7383",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2035"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2035"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#6ED0E0",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "panel-44": {
+        "kind": "Panel",
+        "spec": {
+          "id": 44,
+          "title": "Consommation mensuelle des points de charge par année",
+          "description": "Somme des consommations d’énergie de tous les points de charge.",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "victoriametrics-metrics-datasource",
+                      "version": "v0",
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "label_replace(sum by(year,month)(last_over_time(loadpointEnergyDaily[$__range])),\"monthOfYear\",\"$1\",\"month\",\".*-(..)\")",
+                        "format": "table",
+                        "instant": true,
+                        "legendFormat": "energy",
+                        "range": false
+                      },
+                      "labels": {
+                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
+                      }
+                    },
+                    "refId": "energy",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [
+                {
+                  "kind": "Transformation",
+                  "group": "labelsToFields",
+                  "spec": {
+                    "options": {
+                      "mode": "columns"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "sortBy",
+                  "spec": {
+                    "options": {
+                      "sort": [
+                        {
+                          "field": "monthOfYear"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "groupingToMatrix",
+                  "spec": {
+                    "options": {
+                      "columnField": "year",
+                      "rowField": "monthOfYear",
+                      "valueField": "Value"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "organize",
+                  "spec": {
+                    "options": {
+                      "excludeByName": {},
+                      "indexByName": {},
+                      "orderBy": [
+                        {
+                          "desc": false,
+                          "type": "name"
+                        }
+                      ],
+                      "orderByMode": "auto",
+                      "renameByName": {}
+                    }
+                  }
+                }
+              ],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "barchart",
+            "version": "13.1.1",
+            "spec": {
+              "options": {
+                "barRadius": 0.2,
+                "barWidth": 0.97,
+                "fullHighlight": false,
+                "groupWidth": 0.7,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "overflow": "ellipsis",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "orientation": "auto",
+                "showValue": "auto",
+                "stacking": "none",
+                "tooltip": {
+                  "hideZeros": false,
+                  "maxHeight": 600,
+                  "mode": "multi",
+                  "sort": "none"
+                },
+                "xField": "monthOfYear\\year",
+                "xTickLabelRotation": 0,
+                "xTickLabelSpacing": 0
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "unit": "watth",
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "red"
+                      },
+                      {
+                        "value": 0,
+                        "color": "green"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "fillOpacity": 80,
+                    "gradientMode": "none",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "lineWidth": 1,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": [
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "Value"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Consommation mensuelle du logement par année"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "watth"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "monthOfYear\\year"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Mois"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "string"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2023"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2023"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#E0B400",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2024"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2024"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#73BF69",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2025"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2025"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#5794F2",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2026"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2026"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#B877D9",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2027"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2027"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF9830",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2028"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2028"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F2495C",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2029"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2029"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#56A64B",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2030"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2030"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#8AB8FF",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2031"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2031"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F4D598",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2032"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2032"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#CA95E5",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2033"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2033"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FFCB7D",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2034"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2034"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF7383",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2035"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2035"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#6ED0E0",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "panel-45": {
+        "kind": "Panel",
+        "spec": {
+          "id": 45,
+          "title": "Consommation totale",
+          "description": "Consommation du logement plus la somme des consommations d’énergie de tous les points de charge.",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "victoriametrics-metrics-datasource",
+                      "version": "v0",
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "label_set(sum by(year)(last_over_time({__name__=~\"homeEnergyDaily|loadpointEnergyDaily\"}[$__range])),\"period\",\"total\")",
+                        "format": "table",
+                        "instant": true,
+                        "legendFormat": "energy",
+                        "range": false
+                      },
+                      "labels": {
+                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
+                      }
+                    },
+                    "refId": "energy",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [
+                {
+                  "kind": "Transformation",
+                  "group": "labelsToFields",
+                  "spec": {
+                    "options": {
+                      "mode": "columns"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "sortBy",
+                  "spec": {
+                    "options": {
+                      "sort": [
+                        {
+                          "field": "year"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "groupingToMatrix",
+                  "spec": {
+                    "options": {
+                      "columnField": "year",
+                      "rowField": "period",
+                      "valueField": "Value"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "organize",
+                  "spec": {
+                    "options": {
+                      "excludeByName": {},
+                      "indexByName": {},
+                      "orderBy": [
+                        {
+                          "desc": false,
+                          "type": "name"
+                        }
+                      ],
+                      "orderByMode": "auto",
+                      "renameByName": {}
+                    }
+                  }
+                }
+              ],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "barchart",
+            "version": "13.1.1",
+            "spec": {
+              "options": {
+                "barRadius": 0.2,
+                "barWidth": 0.7,
+                "fullHighlight": false,
+                "groupWidth": 1,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "overflow": "ellipsis",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "orientation": "vertical",
+                "showValue": "auto",
+                "stacking": "none",
+                "tooltip": {
+                  "hideZeros": false,
+                  "maxHeight": 600,
+                  "mode": "single",
+                  "sort": "none"
+                },
+                "xField": "period\\year",
+                "xTickLabelRotation": 0,
+                "xTickLabelSpacing": 300
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "unit": "watth",
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "red"
+                      },
+                      {
+                        "value": 0,
+                        "color": "green"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "fillOpacity": 80,
+                    "gradientMode": "none",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "lineWidth": 1,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": [
+                  {
+                    "matcher": {
+                      "id": "byRegexp",
+                      "options": "^\\d{4}$"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "${__field.name}"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "watth"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "period\\year"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Année"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "string"
+                      },
+                      {
+                        "id": "mappings",
+                        "value": [
+                          {
+                            "options": {
+                              "total": {
+                                "text": "Total"
+                              }
+                            },
+                            "type": "value"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2023"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2023"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#E0B400",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2024"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2024"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#73BF69",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2025"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2025"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#5794F2",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2026"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2026"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#B877D9",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2027"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2027"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF9830",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2028"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2028"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F2495C",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2029"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2029"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#56A64B",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2030"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2030"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#8AB8FF",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2031"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2031"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F4D598",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2032"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2032"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#CA95E5",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2033"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2033"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FFCB7D",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2034"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2034"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF7383",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2035"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2035"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#6ED0E0",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "panel-46": {
+        "kind": "Panel",
+        "spec": {
+          "id": 46,
+          "title": "Consommation totale mensuelle par année",
+          "description": "Consommation du logement plus la somme des consommations d’énergie de tous les points de charge.",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "victoriametrics-metrics-datasource",
+                      "version": "v0",
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "label_replace(sum by(year,month)(last_over_time({__name__=~\"homeEnergyDaily|loadpointEnergyDaily\"}[$__range])),\"monthOfYear\",\"$1\",\"month\",\".*-(..)\")",
+                        "format": "table",
+                        "instant": true,
+                        "legendFormat": "energy",
+                        "range": false
+                      },
+                      "labels": {
+                        "grafana.app/export-label": "victoriametrics-metrics-datasource-1"
+                      }
+                    },
+                    "refId": "energy",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [
+                {
+                  "kind": "Transformation",
+                  "group": "labelsToFields",
+                  "spec": {
+                    "options": {
+                      "mode": "columns"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "sortBy",
+                  "spec": {
+                    "options": {
+                      "sort": [
+                        {
+                          "field": "monthOfYear"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "groupingToMatrix",
+                  "spec": {
+                    "options": {
+                      "columnField": "year",
+                      "rowField": "monthOfYear",
+                      "valueField": "Value"
+                    }
+                  }
+                },
+                {
+                  "kind": "Transformation",
+                  "group": "organize",
+                  "spec": {
+                    "options": {
+                      "excludeByName": {},
+                      "indexByName": {},
+                      "orderBy": [
+                        {
+                          "desc": false,
+                          "type": "name"
+                        }
+                      ],
+                      "orderByMode": "auto",
+                      "renameByName": {}
+                    }
+                  }
+                }
+              ],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "barchart",
+            "version": "13.1.1",
+            "spec": {
+              "options": {
+                "barRadius": 0.2,
+                "barWidth": 0.97,
+                "fullHighlight": false,
+                "groupWidth": 0.7,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "overflow": "ellipsis",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "orientation": "auto",
+                "showValue": "auto",
+                "stacking": "none",
+                "tooltip": {
+                  "hideZeros": false,
+                  "maxHeight": 600,
+                  "mode": "multi",
+                  "sort": "none"
+                },
+                "xField": "monthOfYear\\year",
+                "xTickLabelRotation": 0,
+                "xTickLabelSpacing": 0
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "unit": "watth",
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "red"
+                      },
+                      {
+                        "value": 0,
+                        "color": "green"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "fillOpacity": 80,
+                    "gradientMode": "none",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "lineWidth": 1,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": [
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "Value"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Consommation mensuelle du logement par année"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "watth"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "monthOfYear\\year"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "Mois"
+                      },
+                      {
+                        "id": "unit",
+                        "value": "string"
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2023"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2023"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#E0B400",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2024"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2024"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#73BF69",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2025"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2025"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#5794F2",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2026"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2026"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#B877D9",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2027"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2027"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF9830",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2028"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2028"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F2495C",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2029"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2029"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#56A64B",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2030"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2030"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#8AB8FF",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2031"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2031"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#F4D598",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2032"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2032"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#CA95E5",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2033"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2033"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FFCB7D",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2034"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2034"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#FF7383",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "2035"
+                    },
+                    "properties": [
+                      {
+                        "id": "displayName",
+                        "value": "2035"
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "#6ED0E0",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
       }
     },
     "layout": {
@@ -10071,8 +11889,60 @@
                     {
                       "kind": "GridLayoutItem",
                       "spec": {
-                        "x": 0,
+                        "x": 4,
                         "y": 22,
+                        "width": 5,
+                        "height": 10,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-43"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 9,
+                        "y": 22,
+                        "width": 15,
+                        "height": 10,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-44"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 4,
+                        "y": 32,
+                        "width": 5,
+                        "height": 10,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-45"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 9,
+                        "y": 32,
+                        "width": 15,
+                        "height": 10,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-46"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 0,
+                        "y": 42,
                         "width": 4,
                         "height": 10,
                         "element": {
@@ -10085,7 +11955,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 4,
-                        "y": 22,
+                        "y": 42,
                         "width": 5,
                         "height": 10,
                         "element": {
@@ -10098,7 +11968,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 9,
-                        "y": 22,
+                        "y": 42,
                         "width": 15,
                         "height": 10,
                         "element": {
@@ -10111,7 +11981,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 4,
-                        "y": 32,
+                        "y": 52,
                         "width": 5,
                         "height": 10,
                         "element": {
@@ -10124,7 +11994,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 9,
-                        "y": 32,
+                        "y": 52,
                         "width": 15,
                         "height": 10,
                         "element": {
@@ -10137,7 +12007,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 0,
-                        "y": 42,
+                        "y": 62,
                         "width": 8,
                         "height": 10,
                         "element": {
@@ -10150,7 +12020,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 8,
-                        "y": 42,
+                        "y": 62,
                         "width": 8,
                         "height": 10,
                         "element": {
@@ -10163,7 +12033,7 @@
                       "kind": "GridLayoutItem",
                       "spec": {
                         "x": 16,
-                        "y": 42,
+                        "y": 62,
                         "width": 8,
                         "height": 10,
                         "element": {

@@ -1132,6 +1132,30 @@
     "label-72d7c0d5006034ee": {
       "source_revision": "72d7c0d5006034ee28473b6b2dabed0934e522815ead8c945268837fe97d4a87",
       "translation": "Coûts nets mensuels d’électricité par année"
+    },
+    "label-7260c0fe90619fa0": {
+      "source_revision": "7260c0fe90619fa06cd26267d0c5cdd60f237db03696c21d0a1b42f13dba7091",
+      "translation": "Consommation annuelle des points de charge"
+    },
+    "label-2aed08a94a4452d9": {
+      "source_revision": "2aed08a94a4452d9cdc810c384d94bc1b0a672eddb37daf3c3f5d8f8c6780d8c",
+      "translation": "Consommation du logement plus la somme des consommations d’énergie de tous les points de charge."
+    },
+    "label-caa8917fcb60b609": {
+      "source_revision": "caa8917fcb60b6090b1dcb70c455b0b20ceb6e6dda00b5fffbcad1c0aaf4d1dc",
+      "translation": "Consommation mensuelle des points de charge par année"
+    },
+    "label-888d4040bb1da769": {
+      "source_revision": "888d4040bb1da769f4224a9f8f2dbc7872f7fa7cdb48bdf57faa20e81061bf2a",
+      "translation": "Consommation totale mensuelle par année"
+    },
+    "label-ba05d9e85d1077cb": {
+      "source_revision": "ba05d9e85d1077cbb11a69de398bed0edee40f6571ac92fe5e78b5a14c8bf135",
+      "translation": "Somme des consommations d’énergie de tous les points de charge."
+    },
+    "label-b33dbe0d8b141c0b": {
+      "source_revision": "b33dbe0d8b141c0b02fa1aa2f03ef1f23d1fcdc23752b95bf9f40ddd67317471",
+      "translation": "Consommation totale"
     }
   }
 }

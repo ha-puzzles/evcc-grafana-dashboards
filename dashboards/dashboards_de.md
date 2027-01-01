@@ -6,13 +6,13 @@
 
 ### Energie
 
-Energiesummen, jährlicher und monatlicher PV-Ertrag, Hausverbrauch, Netzbezug und Kennzahlen über den gesamten erfassten Zeitraum.
+Energiesummen, jährlicher und monatlicher PV-Ertrag, Haus- und Ladepunktverbrauch sowie Kennzahlen über den gesamten erfassten Zeitraum.
 
 ![EVCC: Gesamtzeitraum — Energie](../img/screenshots/de/evcc-gesamtzeitraum-energie.png)
 
 ### Finanzen
 
-Stromkosten und Einnahmen, Amortisation von PV-Anlage und Speicher sowie Fahrzeugkosten über den gesamten erfassten Zeitraum.
+Monatliche Stromkosten und Einnahmen sowie jährliche und monatliche Vergleiche der Netzbezugs- und Nettostromkosten über den gesamten erfassten Zeitraum.
 
 ![EVCC: Gesamtzeitraum — Finanzen](../img/screenshots/de/evcc-gesamtzeitraum-finanzen.png)
 
